@@ -44,12 +44,12 @@ Here is a breakdown of what these values represent, each row in the CurveFile is
 - BaseElev - The elevation of the channel bottom after bathymetry has been estimated where the stream cell is located.
 - DEM_Elev - The elevation of the input DEM (before bathymetry estimation) where the stream cell is located.
 - QMax - The maximum flow used to generate the rating curves for the stream cell. This should be nearly equal to the value for the stream reach in the - - max_flow_field. The value will not likely be identical to the value in the max_flow_field as ARC iteratively solves Manning's equation and does so by - iteratively increasing the streamflow. 
-- depth_a - In the formula $depth = a * streamflow^b$, this value represent $a$.
-- depth_b - In the formula $depth = a * streamflow^b$, this value represent $b$.
-- tw_a - In the formula $top-width = a * streamflow^b$, this value represent $a$.
-- tw_b - In the formula $top-width = a * streamflow^b$, this value represent $b$.
-- vel_a - In the formula $velocity = a * streamflow^b$, this value represent $a$.
-- vel_b - In the formula $velocity = a * streamflow^b$, this value represent $b$.
+- depth_a - In the formula $depth = a * streamflow^b$, this value represent $a$. The value estimates a water depth at the stream channel thalweg for the stream cell. 
+- depth_b - In the formula $depth = a * streamflow^b$, this value represent $b$. The value estimates a water depth at the stream channel thalweg for the stream cell. 
+- tw_a - In the formula $top-width = a * streamflow^b$, this value represent $a$. The value estimates a top-width of the flow for the stream cell. 
+- tw_b - In the formula $top-width = a * streamflow^b$, this value represent $b$. The value estimates a top-width of the flow for the stream cell.
+- vel_a - In the formula $velocity = a * streamflow^b$, this value represent $a$. The value estimates a cross-section average velocity of the flow for the stream cell.
+- vel_b - In the formula $velocity = a * streamflow^b$, this value represent $b$. The value estimates a cross-section average velocity of the flow for the stream cell.
 
 
 
