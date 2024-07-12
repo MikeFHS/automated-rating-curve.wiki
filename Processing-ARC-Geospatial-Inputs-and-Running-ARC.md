@@ -46,10 +46,10 @@ Here is a breakdown of what these values represent, each row in the CurveFile is
 - QMax - The maximum flow used to generate the rating curves for the stream cell. This should be nearly equal to the value for the stream reach in the - - max_flow_field. The value will not likely be identical to the value in the max_flow_field as ARC iteratively solves Manning's equation and does so by - iteratively increasing the streamflow. 
 - depth_a - In the formula $depth = a * streamflow^b$, this value represent $a$.
 - depth_b - In the formula $depth = a * streamflow^b$, this value represent $b$.
-- tw_a,
-- tw_b,
-- vel_a,
-- vel_b
+- tw_a - In the formula $top-width = a * streamflow^b$, this value represent $a$.
+- tw_b - In the formula $top-width = a * streamflow^b$, this value represent $b$.
+- vel_a - In the formula $velocity = a * streamflow^b$, this value represent $a$.
+- vel_b - In the formula $velocity = a * streamflow^b$, this value represent $b$.
 
 
 
