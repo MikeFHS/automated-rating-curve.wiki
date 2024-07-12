@@ -31,3 +31,10 @@ Once the script is ran, you should be ready to run your ARC simulation. `process
 ![image](https://github.com/user-attachments/assets/4616432a-01dc-4e8f-8474-4244a9f9e309)
 
 After running the prompted command in the image above, you should find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder. If you do, congrats! You've completed an ARC simulation!
+
+Here is what the `CurveFile.csv` looks like:
+
+![image](https://github.com/user-attachments/assets/41b46994-2914-4a71-b44b-7d91a66a3695)
+
+
+
