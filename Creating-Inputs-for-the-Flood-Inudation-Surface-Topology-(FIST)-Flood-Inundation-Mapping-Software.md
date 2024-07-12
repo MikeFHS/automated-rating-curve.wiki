@@ -24,7 +24,21 @@ The rows in this image describe the location of outlet points for the streams in
 
 Once `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
 
+The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` inputs:
 
+1. WatershedName
+2. CurveParam_File
+3. COMID_Q_File
+4. STRM_Raster_File
+5. DEM_Raster_File
+6. OutGeoJSON_File
+7. SEED_Lat
+8. SEED_Lon
+9. SEED_COMID
+10. SEED_r
+11. SEED_c
+12. SEED_MinElev
+13. SEED_MaxElev
 
 
 
