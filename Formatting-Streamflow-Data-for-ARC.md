@@ -6,7 +6,6 @@ Once the retrospective and return period datasets are downloaded, the directorie
 
 ![image](https://github.com/user-attachments/assets/e43ab48b-cd56-42b1-8577-0365a4b789c6)
 
-
 and contains: 
 
 - COMID or the stream reach's unique identifier
@@ -20,6 +19,4 @@ and contains:
 - 50-year return period streamflow, cubic meters per second (rp50)
 - 100-year return period streamflow, cubic meters per second (rp100)
 
-
-
-The ARC streamline data must be converted into a raster in order to work properly. The "ARC_SetupProcess_using_Geospatial_Datasets.Process_AutoRoute_Geospatial_Data()" function will perform that conversion for you while building other datasets. 
+The resulting streamflow is used by ARC user to define a baseflow, for bathymetry estimation, and a maximum flow, to used as the highest streamflow used in estimating an ARC synthetic rating curve. 
