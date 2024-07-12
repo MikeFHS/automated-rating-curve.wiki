@@ -26,13 +26,13 @@ Once `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()` has built the SE
 
 The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` inputs:
 
-1. WatershedName
-2. CurveParam_File
-3. COMID_Q_File
-4. STRM_Raster_File
-5. DEM_Raster_File
-6. OutGeoJSON_File
-7. SEED_Lat
+1. WatershedName (str): The name of the watershed or area of interest you're simulating.
+2. CurveParam_File (str): The CurveFile.csv you created in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+3. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
+4. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+5. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+6. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
+7. SEED_Lat 
 8. SEED_Lon
 9. SEED_COMID
 10. SEED_r
