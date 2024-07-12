@@ -44,6 +44,12 @@ The output GeoJSON contains point features that look like the image below:
 
 ![image](https://github.com/user-attachments/assets/d82b1355-d85b-4c6a-ad9c-d26bf004062d)
 
+These points are fed into FIST producing a flood inundation map like the image below:
+
+![image](https://github.com/user-attachments/assets/942d8d66-6c7e-41ff-a98e-a3c23b62161b)
+
+
+
 
 
 
