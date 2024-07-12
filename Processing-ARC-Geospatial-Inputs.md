@@ -36,5 +36,20 @@ Here is what the `CurveFile.csv` looks like:
 
 ![image](https://github.com/user-attachments/assets/41b46994-2914-4a71-b44b-7d91a66a3695)
 
+Here is a breakdown of what these values represent, each row in the CurveFile is a stream cell in your domain of interest:
+
+COMID - The unique identifier for the stream reach. Even if this is "rivid" or "HydroID" in the original stream network, ARC currently outputs the name as COMID in the CurveFile.
+Row - The row in the stream raster and DEM where the stream cell is located.
+Col - The column in the stream raster and DEM where the stream cell is located.
+BaseElev - The elevation of the channel bottom after bathymetry has been estimated where the stream cell is located.
+DEM_Elev - The elevation of the input DEM (before bathymetry estimation) where the stream cell is located.
+QMax - The maximum flow used to generate the rating curves for the stream cell. This should be nearly equal to the value for the stream reach in the max_flow_field. The value will not likely be identical to the value in the max_flow_field as ARC iteratively solves Manning's equation and does so by iteratively increasing the streamflow. 
+depth_a,
+depth_b,
+tw_a,
+tw_b,
+vel_a,
+vel_b
+
 
 
