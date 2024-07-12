@@ -8,3 +8,5 @@ To create the inputs for FIST, the Python script `Curves_to_GeoJSON.py` was crea
 
 2. Creates a GeoJSON file that will be used by FIST to simulate flood inundation. 
 
+The process of creating the SEED dataset can be quite a slow process but it is only required before the first simulation. Once the "SEED_Points.txt" file is built, the script can by-pass creating the file and just read it into memory instead.
+
