@@ -40,6 +40,11 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 12. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 13. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 
+The output GeoJSON contains point features that look like the image below:
+
+![image](https://github.com/user-attachments/assets/d82b1355-d85b-4c6a-ad9c-d26bf004062d)
+
+
 
 
 
