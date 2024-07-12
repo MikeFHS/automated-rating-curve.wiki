@@ -1,6 +1,6 @@
 Once we have a streamflow dataset handy, we need to get to producing ARC's geospatial inputs and it's input file. 
 
-It's important to remember that while we are inputting vector data, such our flowline shapefile, ARC requires all inputs to be raster and to share a common grid. 
+It's important to remember that while we are inputting vector data, such our flowline shapefile, ARC requires all inputs to be raster and to share a common grid structure. 
 
 The geospatial inputs that ARC requires are:
 
@@ -11,3 +11,7 @@ The geospatial inputs that ARC requires are:
 To achieve the needed consistence of a common grid, the `process_geospatial_data.Process_AutoRoute_Geospatial_Data()` function in the `process_geospatial_data.py` script within this repository functions to convert all input geospatial data into a raster that is the same grid as the DEM your utilizing.  
 
 The streamline data you use in your ARC simulation will need to be same that you used to create your flow inputs in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
+
+Once the script is ran, you should be ready to run your ARC simulation. `process_geospatial_data.py` will let you know its ready by sending the message below. 
+
+![image](https://github.com/user-attachments/assets/4616432a-01dc-4e8f-8474-4244a9f9e309)
