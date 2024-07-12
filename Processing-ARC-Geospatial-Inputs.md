@@ -9,3 +9,5 @@ The geospatial inputs that ARC requires are:
   3. Streamlines such as the [TDX-Hydro flowlines used by the GEOGLOWS ECMWF Streamflow Service](http://geoglows-v2.s3-website-us-west-2.amazonaws.com/#streams/). 
 
 To achieve the needed consistence of a common grid, the `process_geospatial_data.Process_AutoRoute_Geospatial_Data()` function in the `process_geospatial_data.py` script within this repository functions to convert all input geospatial data into a raster that is the same grid as the DEM your utilizing.  
+
+The streamline data you use in your ARC simulation will need to be same that you used to create your flow inputs in Step 1. 
