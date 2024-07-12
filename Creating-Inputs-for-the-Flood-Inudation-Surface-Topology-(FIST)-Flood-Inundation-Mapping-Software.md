@@ -10,3 +10,17 @@ To create the inputs for FIST, the Python script `Curves_to_GeoJSON.py` was crea
 
 The process of creating the SEED dataset can be quite a slow process but it is only required before the first simulation. Once the "SEED_Points.txt" file is built, the script can by-pass creating the file and just read it into memory instead.
 
+The function `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()` in the `Curves_To_GeoJSON.py` script provides us the ability to create the SEED dataset. It has three inputs:
+
+1. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
+2. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+3. SEED_Point_File (str): The path to the file where you will store you SEED output. 
+
+Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()`, your seed data output will look something like the image below:
+
+![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
+
+
+
+
+
