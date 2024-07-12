@@ -1,3 +1,6 @@
 A streamflow dataset is one of the primary inputs into ARC. The inputs are based upon a vector network of stream reaches that have a streamflow associated with them. Two of the more famous of these datasets are the [National Water Model (NWM)](https://water.noaa.gov/about/nwm) and the [Group on Earth Observation (GEO) Global Water Sustainability (GEOGlOWS) European Centre for Medium Range Weather Forecasts (ECMWF) Streamflow Service](https://geoglows.ecmwf.int/). We will focus our instructions on using the GEOGLOWS ECMWF Streamflow Service. 
 
+We will first need to download the streamflow data needed for ARC to function. Historic and return period interval streamflow data from the GEOGLOWS ECMWF Streamflow Service that can be accessed [here](https://data.geoglows.org/available-data). You will need to download the [retrospective](http://geoglows-v2-retrospective.s3-website-us-west-2.amazonaws.com/#retrospective/) and [return period](http://geoglows-v2-retrospective.s3-website-us-west-2.amazonaws.com/#return-periods/) datasets as netCDF files for your domain of interest to produce your ARC input file. 
+
+
 The ARC streamline data must be converted into a raster in order to work properly. The "ARC_SetupProcess_using_Geospatial_Datasets.Process_AutoRoute_Geospatial_Data()" function will perform that conversion for you while building other datasets. 
