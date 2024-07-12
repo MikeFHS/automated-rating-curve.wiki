@@ -1,0 +1,1 @@
+Once you have ARC output, mainly your `Curvefile.csv`, we can use this to create flood inundation maps. 
