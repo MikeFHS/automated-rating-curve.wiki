@@ -2,4 +2,10 @@ Once we have a streamflow dataset handy, we need to get to producing ARC's geosp
 
 It's important to remember that while we are inputting vector data, such our flowline shapefile, ARC requires all inputs to be raster and to share a common grid. 
 
-The ARC streamline data must be converted into a raster in order to work properly. The "ARC_SetupProcess_using_Geospatial_Datasets.Process_AutoRoute_Geospatial_Data()" function will perform that conversion for you while building other datasets. 
+The geospatial inputs that ARC requires are:
+
+  1. Digital Elevation Model (DEM) such as the [1/3 Arc Second Data from the U. S. Geological Survey (USGS) 3DEP Program](https://apps.nationalmap.gov/downloader/)
+  2. Land Cover/Land Use (LU/LC) such as the [2011 National Landcover Database](https://www.mrlc.gov/data/nlcd-2011-land-cover-conus)
+  3. Streamlines such as the [TDX-Hydro flowlines used by the GEOGLOWS ECMWF Streamflow Service](http://geoglows-v2.s3-website-us-west-2.amazonaws.com/#streams/). 
+
+To achieve the needed consistence of a common grid, the `process_geospatial_data.Process_AutoRoute_Geospatial_Data()` function in the `process_geospatial_data.py` script within this repository functions to convert all input geospatial data into a raster that is the same grid as the DEM your utilizing.  
