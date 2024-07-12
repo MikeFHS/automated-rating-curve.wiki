@@ -10,6 +10,14 @@ The geospatial inputs that ARC requires are:
 
 To achieve the needed consistence of a common grid, the `process_geospatial_data.Process_AutoRoute_Geospatial_Data()` function in the `process_geospatial_data.py` script within this repository functions to convert all input geospatial data into a raster that is the same grid as the DEM your utilizing.  
 
+`process_geospatial_data.Process_AutoRoute_Geospatial_Data()` assumes that you've stored your inputs in a specific way.
+
+In the same directory where you're planning to store your inputs should be:
+
+1. A "DEM" directory with a GeoTIFF named "DEM.tif" representing your DEM input.
+2. A "LandCover" directory with a GeoTIFF named "LandCover.tif" representing your LU/LC input.
+3. A "StrmShp" directory with a shapefile named "StreamShapefile.shp" representing your streamline input. 
+
 The streamline data you use in your ARC simulation will need to be same that you used to create your flow inputs in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
 
 Once the script is ran, you should be ready to run your ARC simulation. `process_geospatial_data.py` will let you know its ready by sending the message below. If you see this message and find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder, congrats! You've completed an ARC simulation!
