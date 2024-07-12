@@ -20,6 +20,8 @@ In the same directory where you're planning to store your inputs should be:
 
 The streamline data you use in your ARC simulation will need to be same that you used to create your flow inputs in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
 
-Once the script is ran, you should be ready to run your ARC simulation. `process_geospatial_data.py` will let you know its ready by sending the message below. If you see this message and find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder, congrats! You've completed an ARC simulation!
+Once the script is ran, you should be ready to run your ARC simulation. `process_geospatial_data.py` will let you know its ready by sending the message below. 
 
 ![image](https://github.com/user-attachments/assets/4616432a-01dc-4e8f-8474-4244a9f9e309)
+
+After running the prompted command in the image above, you should find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder. If you do, congrats! You've completed an ARC simulation!
