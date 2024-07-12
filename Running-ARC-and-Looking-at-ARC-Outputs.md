@@ -1,4 +1,6 @@
-After running the prompted command in the image above, you should find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder. If you do, congrats! You've completed an ARC simulation!
+Now let's run the command at the bottom of [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs-and-Running-ARC).
+
+Once the simulation completes, you should find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder. If you do, congrats! You've completed an ARC simulation!
 
 Here is what the `CurveFile.csv` looks like:
 
