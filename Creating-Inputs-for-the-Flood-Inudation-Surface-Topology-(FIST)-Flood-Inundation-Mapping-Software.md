@@ -20,7 +20,7 @@ Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()`, yo
 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
-The rows in this image describe the outlet points for the streams in your simulation.
+The rows in this image describe the location of outlet points for the streams in your simulation. FIST needs to know this information.
 
 Once `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
 
