@@ -2,7 +2,7 @@ A streamflow dataset is one of the primary inputs into ARC. The inputs are based
 
 We will first need to download the streamflow data needed for ARC to function. Historic and return period interval streamflow data from the GEOGLOWS ECMWF Streamflow Service that can be accessed [here](https://data.geoglows.org/available-data). You will need to download the [retrospective](http://geoglows-v2-retrospective.s3-website-us-west-2.amazonaws.com/#retrospective/) and [return period](http://geoglows-v2-retrospective.s3-website-us-west-2.amazonaws.com/#return-periods/) datasets as netCDF files for your domain of interest to produce your ARC input file on your machine. 
 
-Once the retrospective and return period datasets are downloaded, the directories hosting these datasets and the location you would like to save your ARC streamflow input file are passed to the `streamflow_processing.Create_ARC_Streamflow_Input()` function in the `streamflow_processing.py` script. The output will be a csv file that looks like this: 
+Once the retrospective and return period datasets are downloaded, the directories hosting these datasets and the location you would like to save your ARC streamflow input file are passed to the `streamflow_processing.Create_ARC_Streamflow_Input()` function in the `streamflow_processing.py` script in this repository. The output will be a csv file that looks like this: 
 
 ![image](https://github.com/user-attachments/assets/e43ab48b-cd56-42b1-8577-0365a4b789c6)
 
