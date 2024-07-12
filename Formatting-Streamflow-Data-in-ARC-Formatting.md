@@ -10,6 +10,9 @@ Once the retrospective and return period datasets are downloaded, the directorie
 - maximum flow (qout_max) 
 - 2-year return period streamflow (rp2)
 - 5-year return period streamflow (rp5) 
-
+- 10-year return period streamflow (rp10)
+- 25-year return period streamflow (rp25)
+- 50-year return period streamflow (rp50)
+- 100-year return period streamflow (rp100)
 
 The ARC streamline data must be converted into a raster in order to work properly. The "ARC_SetupProcess_using_Geospatial_Datasets.Process_AutoRoute_Geospatial_Data()" function will perform that conversion for you while building other datasets. 
