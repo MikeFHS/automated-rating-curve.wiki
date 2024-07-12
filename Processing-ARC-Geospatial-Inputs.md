@@ -12,17 +12,11 @@ To achieve the needed consistence of a common grid, the `process_geospatial_data
 
 Here are the arguments for `process_geospatial_data.Process_AutoRoute_Geospatial_Data()`:
 
-- Main_Directory: str
-   Path to the directory where ARC inputs are stored and where outputs will also be stored.
-- id_field: str
-   Name of the ID field containing the unique identifier for your stream shapefile.
-- max_flow_field: str
-   Name of the field containing the maximum streamflow input into ARC that is within the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
-- baseflow_field: str
-   Name of the field containing the baseflow input into ARC that is within the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
-- flow_file_path: str
-   Path to 
-
+- Main_Directory (str): Path to the directory where ARC inputs are stored and where outputs will also be stored.
+- id_field (str): Name of the ID field containing the unique identifier for your stream shapefile.
+- max_flow_field (str): Name of the field containing the maximum streamflow input into ARC that is within the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
+- baseflow_field (str): Name of the field containing the baseflow input into ARC that is within the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
+- flow_file_path (str): Path to the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC).
 
 `process_geospatial_data.Process_AutoRoute_Geospatial_Data()` also assumes that you've stored your inputs in a specific way. In the same directory where you're planning to store your inputs should be:
 
