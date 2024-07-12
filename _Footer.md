@@ -1,1 +1,0 @@
-Step 1: [Formatting Streamflow Data for ARC](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC)
