@@ -4,6 +4,9 @@ We will first need to download the streamflow data needed for ARC to function. H
 
 Once the retrospective and return period datasets are downloaded, the directories hosting these datasets and the location you would like to save your ARC streamflow input file are passed to the `streamflow_processing.Create_ARC_Streamflow_Input()` function in the `streamflow_processing.py` script. The output will be a csv file that looks like this: 
 
+![image](https://github.com/user-attachments/assets/e43ab48b-cd56-42b1-8577-0365a4b789c6)
+
+
 and contains: 
 
 - COMID or the stream reach's unique identifier
