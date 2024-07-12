@@ -44,8 +44,8 @@ Here is a breakdown of what these values represent, each row in the CurveFile is
 - BaseElev - The elevation of the channel bottom after bathymetry has been estimated where the stream cell is located.
 - DEM_Elev - The elevation of the input DEM (before bathymetry estimation) where the stream cell is located.
 - QMax - The maximum flow used to generate the rating curves for the stream cell. This should be nearly equal to the value for the stream reach in the - - max_flow_field. The value will not likely be identical to the value in the max_flow_field as ARC iteratively solves Manning's equation and does so by - iteratively increasing the streamflow. 
-- depth_a - In the formula depth = a * discharge ^ b, this value represent a.
-- depth_b - In the formula depth = a * discharge ^ b, this value represent b.
+- depth_a - In the formula $\depth = astreamflow^b$, this value represent a.
+- depth_b - In the formula $\depth = astreamflow^b$, this value represent b.
 - tw_a,
 - tw_b,
 - vel_a,
