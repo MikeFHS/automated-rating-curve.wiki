@@ -26,3 +26,5 @@ and contains:
 - 100-year return period streamflow, cubic meters per second (rp100)
 
 The resulting streamflow is used by ARC user to define a baseflow, for bathymetry estimation, and a maximum flow, to used as the highest streamflow used in estimating an ARC synthetic rating curve. 
+
+[Here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing) is a shared folder that contains test data for the Shields River in Montana. The "NetCDF_RecurrenceInterval_Folder" corresponds to "714_ReturnPeriods" in the shared folder. The "NetCDF_Historical_Folder" corresponds to "714_HistoricFlows" in the shared folder. These data were downloaded from the [GEOGlOWS ECMWF Streamflow Service](https://geoglows.ecmwf.int/).
