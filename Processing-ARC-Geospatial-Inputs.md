@@ -30,7 +30,7 @@ Once the script is ran, you should be ready to run your ARC simulation. `process
 
 ![image](https://github.com/user-attachments/assets/4616432a-01dc-4e8f-8474-4244a9f9e309)
 
-A test case for the Shields Watershed in Montana, with the "DEM", "LandCover", and "StrmShp" inputs can be accessed [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing).
+A test case for the Shields River watershed in Montana, with the "DEM", "LandCover", and "StrmShp" inputs can be accessed [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing).
 
 
 
