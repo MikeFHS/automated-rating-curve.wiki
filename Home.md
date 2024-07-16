@@ -1,4 +1,4 @@
-Welcome to the Automated Rated Curve (ARC) wiki! Here, we will give you step-by-step guidance on how to use and abuse the ARC tool. For each step in the process we have a test case set up for the Shield River watershed in Montana. The data can be downloaded [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing).
+Welcome to the Automated Rated Curve (ARC) wiki! Here, we will give you step-by-step guidance on how to use and abuse the ARC tool. For each step in the process we have a test case set up for the Shield River watershed in Montana. The data can be downloaded [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing). Make sure to follow the set-up instructions in the repositories [README](https://github.com/MikeFHS/automated-rating-curve/blob/full-workflow/README.md) before proceeding.
 
 1. [Formatting Streamflow Data for ARC](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC)
 2. [Processing ARC Geospatial Inputs](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs)
