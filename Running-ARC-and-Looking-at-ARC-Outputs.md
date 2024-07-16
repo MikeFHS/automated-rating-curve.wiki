@@ -27,4 +27,4 @@ ARC has used [Manning's equation](https://www.weather.gov/aprfc/NormalDepthCalc)
 
 From these 15 sets of solutions, ARC then fits a power function (e.g., $depth = a * streamflow^b$) to the data to produce the rating curves described by the a and b variables above in the `CurveFile.csv`. 
 
-If you're using the Shields Test Case, once you have a `CurveFile.csv` then let's proceed to Step 4: [Creating Inputs for the Flood Inudation Surface Topology (FIST) Flood Inundation Mapping Software](https://github.com/MikeFHS/automated-rating-curve/wiki/Creating-Inputs-for-the-Flood-Inudation-Surface-Topology-(FIST)-Flood-Inundation-Mapping-Software)
+If you're using the Shields Test Case, once you have a `CurveFile.csv` then let's proceed to Step 4: [Creating Inputs for the Flood Inudation Surface Topology (FIST) Flood Inundation Mapping Software](https://github.com/MikeFHS/automated-rating-curve/wiki/Creating-Inputs-for-the-Flood-Inudation-Surface-Topology-(FIST)-Flood-Inundation-Mapping-Software).
