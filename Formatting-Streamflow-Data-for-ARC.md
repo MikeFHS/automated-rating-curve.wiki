@@ -27,7 +27,9 @@ and contains:
 
 The resulting streamflow is used by ARC user to define a baseflow, for bathymetry estimation, and a maximum flow, to used as the highest streamflow used in estimating an ARC synthetic rating curve. 
 
-[Here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing) is a shared folder that contains test data for the Shields River in Montana. The "NetCDF_RecurrenceInterval_Folder" corresponds to "714_ReturnPeriods" in the shared folder. The "NetCDF_Historical_Folder" corresponds to "714_HistoricFlows" in the shared folder. These data were downloaded from the [GEOGLOWS ECMWF Streamflow Service](https://geoglows.ecmwf.int/). Please try running this test case on your own.
+[Here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing) is a shared folder that contains test data for the Shields River in Montana. The "NetCDF_RecurrenceInterval_Folder" corresponds to "714_ReturnPeriods" in the shared folder. The "NetCDF_Historical_Folder" corresponds to "714_HistoricFlows" in the shared folder. These data were downloaded from the [GEOGLOWS ECMWF Streamflow Service](https://geoglows.ecmwf.int/). 
+
+Try running this test case on your own using [example_step1.py](https://github.com/MikeFHS/automated-rating-curve/blob/full-workflow/example_step1.py) on your local machine. Make sure that example_step1.py remains the "automated-rating-curve" directory on your local machine.
 
 Once you've got an output csv (the "Outfile_file_path" file), lets proceed to Step 2: [Processing ARC Geospatial Inputs](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs)
 
