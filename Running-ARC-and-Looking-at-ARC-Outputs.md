@@ -1,4 +1,7 @@
-Now let's run the command at the bottom of [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs-and-Running-ARC).
+Now let's run the command that [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs-and-Running-ARC) prompted you to run after completing it's processing. It should look something like what's pictured below.
+
+![image](https://github.com/user-attachments/assets/4616432a-01dc-4e8f-8474-4244a9f9e309)
+
 
 Once the simulation completes, you should find a `CurveFile.csv` and `VDT_Database.txt` in your "VDT" folder. If you do, congrats! You've completed an ARC simulation!
 
