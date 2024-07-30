@@ -4,7 +4,7 @@ We will first need to download the streamflow data needed for ARC to function. H
 
 Once the retrospective and return period datasets are downloaded, the directories hosting these datasets and the location you would like to save your ARC streamflow input file are passed to the `streamflow_processing.Create_ARC_Streamflow_Input()` function in the `streamflow_processing.py` script in this repository. `streamflow_processing.Create_ARC_Streamflow_Input()` requires the following inputs:
 
-1. NetCDF_RecurrenceInterval_Folder (str): The path to the directory containing a NetCDF of GEOGLOWS recurrence intervals for the stream reaches in your domain of interest.
+1. NetCDF_RecurrenceInterval_File_Path (str): The file path and filename of a NetCDF of GEOGLOWS ECWMF streamflow service recurrence intervals in your domain of interest.
 2. NetCDF_Historical_Folder (str): The path to the directory containing NetCDF's of GEOGLOWS retrospective streamflow estimates for the stream reaches in your domain of interest.
 3. Outfile_file_path (str): The path and filename of the file containing the ARC formatted streamflow data (see the image below).
 
