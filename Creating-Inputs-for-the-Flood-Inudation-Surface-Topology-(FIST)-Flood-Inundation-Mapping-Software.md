@@ -32,13 +32,14 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 4. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 5. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 6. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
-7. SEED_Lat (arr): An array of latitude float values read from the SEED file that describe the locations of stream outlets in your domain of interest.
-8. SEED_Lon (arr): An array of longitude float values read from the SEED file that describe the locations of stream outlets in your domain of interest.
-9. SEED_COMID (arr): An array of integers that are unique stream identifiers read from the SEED file that identify the streams in your domain of interest.
-10. SEED_r (arr): An array of integers that describe the row values read from the SEED file. These row values are the row where the SEED values are in the stream cell raster.
-11. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
-12. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
-13. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
+7. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
+8. SEED_Lat (arr): An array of latitude float values read from the SEED file that describe the locations of stream outlets in your domain of interest.
+9. SEED_Lon (arr): An array of longitude float values read from the SEED file that describe the locations of stream outlets in your domain of interest.
+10. SEED_COMID (arr): An array of integers that are unique stream identifiers read from the SEED file that identify the streams in your domain of interest.
+11. SEED_r (arr): An array of integers that describe the row values read from the SEED file. These row values are the row where the SEED values are in the stream cell raster.
+12. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
+13. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
+14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 
 The output GeoJSON contains point features that look like the image below:
 
