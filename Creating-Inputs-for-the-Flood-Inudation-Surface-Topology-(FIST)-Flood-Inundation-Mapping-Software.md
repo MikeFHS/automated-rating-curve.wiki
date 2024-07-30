@@ -10,19 +10,19 @@ To create the inputs for FIST, the Python script `Curves_to_GeoJSON.py` was crea
 
 The process of creating the SEED dataset can be quite a slow process but it is only required before the first simulation. Once the "SEED_Points.txt" file is built, the script can by-pass creating the file and just read it into memory instead.
 
-The function `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()` in the `Curves_To_GeoJSON.py` script provides us the ability to create the SEED dataset. It has three inputs:
+The function `Curves_To_GeoJSON.Write_SEED_Data_To_File()` in the `Curves_To_GeoJSON.py` script provides us the ability to create the SEED dataset. It has three inputs:
 
 1. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
 2. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 3. SEED_Point_File (str): The path to the file where you will store you SEED output. 
 
-Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()`, your seed data output will look something like the image below:
+Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your seed data output will look something like the image below:
 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
 The rows in this image describe the location of outlet points for the streams in your simulation. FIST needs to know this information.
 
-Once `Curves_To_GeoJSON.Write_SEED_Data_To_File_FAST_UPDATED()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
+Once `Curves_To_GeoJSON.Write_SEED_Data_To_File()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
 
 The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` inputs:
 
