@@ -41,9 +41,9 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 13. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 
-The output GeoJSON contains point features that look like the image below:
+The output GeoJSON contains point features that look like the image below. All unnecessary spacing has been removed from the GeoJSON to reduce the file size:
 
-![image](https://github.com/user-attachments/assets/d82b1355-d85b-4c6a-ad9c-d26bf004062d)
+![image](https://github.com/user-attachments/assets/d8c529d5-dee3-4dfd-bc42-fad1d79bf9bb)
 
 The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST primarily utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
 
