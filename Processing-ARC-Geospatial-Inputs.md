@@ -32,7 +32,7 @@ Once the script is ran, you should be ready to run your ARC simulation. `process
 
 A test case for the Shields River watershed in Montana, with the "DEM", "LandCover", and "StrmShp" inputs can be accessed [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing). 
 
-Try running this test case on your own using [example_step2.py](https://github.com/MikeFHS/automated-rating-curve/blob/full-workflow/example_step2.py) on your local machine using the test case data provided above. Make sure that example_step2.py remains the "automated-rating-curve" directory on your local machine. 
+Try running this test case on your own using [example_step2.py](https://github.com/MikeFHS/automated-rating-curve/blob/example_step2.py) on your local machine using the test case data provided above. Make sure that example_step2.py remains the "automated-rating-curve" directory on your local machine. 
 
 Once you've successfully ran the test case on your own. Let's proceed to Step 3: [Running ARC and Looking at ARC Outputs](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs)
 
