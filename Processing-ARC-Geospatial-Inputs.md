@@ -18,7 +18,7 @@ Here are the arguments for `process_geospatial_data.Process_AutoRoute_Geospatial
 - baseflow_field (str): Name of the field containing the baseflow input into ARC that is within the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
 - flow_file_path (str): Path to the flow file you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC).
 
-`process_geospatial_data.Process_AutoRoute_Geospatial_Data()` also assumes that you've stored your inputs in a specific way. In the same directory where you're planning to store your inputs should be:
+`process_geospatial_data.Process_ARC_Geospatial_Data()` also assumes that you've stored your inputs in a specific way. In the same directory where you're planning to store your inputs should be:
 
 1. A "DEM" directory with a GeoTIFF named "DEM.tif" representing your DEM input.
 2. A "LandCover" directory with a GeoTIFF named "LandCover.tif" representing your LU/LC input.
