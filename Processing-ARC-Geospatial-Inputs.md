@@ -8,9 +8,9 @@ The geospatial inputs that ARC requires are:
   2. Land Cover/Land Use (LU/LC) such as the [2011 National Landcover Database](https://www.mrlc.gov/data/nlcd-2011-land-cover-conus)
   3. Streamlines such as the [TDX-Hydro flowlines used by the GEOGLOWS ECMWF Streamflow Service](http://geoglows-v2.s3-website-us-west-2.amazonaws.com/#streams/). 
 
-To achieve the needed consistence of a common grid, the `process_geospatial_data.Process_AutoRoute_Geospatial_Data()` function in the `process_geospatial_data.py` script within this repository functions to convert all input geospatial data into a raster that is the same grid as the DEM your utilizing.  
+To achieve the needed consistence of a common grid, the `process_geospatial_data.Process_ARC_Geospatial_Data()` function in the `process_geospatial_data.py` script within this repository functions to convert all input geospatial data into a raster that is the same grid as the DEM your utilizing.  
 
-Here are the arguments for `process_geospatial_data.Process_AutoRoute_Geospatial_Data()`:
+Here are the arguments for `process_geospatial_data.Process_ARC_Geospatial_Data()`:
 
 - Main_Directory (str): Path to the directory where ARC inputs are stored and where outputs will also be stored.
 - id_field (str): Name of the ID field containing the unique identifier for your stream shapefile.
