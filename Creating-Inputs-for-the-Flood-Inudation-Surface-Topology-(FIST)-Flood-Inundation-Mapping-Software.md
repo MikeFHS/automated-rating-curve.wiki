@@ -4,7 +4,7 @@ For the same stream network you used to create your `CurveFile.csv`, you'll also
 
 To create the inputs for FIST, the Python script `Curves_to_GeoJSON.py` was created. The script does two things. 
 
-1. Builds the SEED dataset which determines the locations of all stream outlets in the stream raster shapefile we built in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
+1. Builds the SEED dataset which determines the upstream extents of the stream raster shapefile we built in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
 
 2. Creates a GeoJSON file that will be used by FIST to simulate flood inundation. 
 
@@ -20,7 +20,7 @@ Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your seed data 
 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
-The rows in this image describe the location of outlet points for the streams in your simulation. FIST needs to know this information.
+The rows in this image describe the location of the furthest upstream stream cells for the streams in your simulation. FIST needs to know this information.
 
 Once `Curves_To_GeoJSON.Write_SEED_Data_To_File()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
 
@@ -45,7 +45,7 @@ The output GeoJSON contains point features that look like the image below. It's 
 
 ![image](https://github.com/user-attachments/assets/1cc3a6e6-b55c-4899-a92e-2c169384a571)
 
-The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST primarily utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
+The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
 
 These points are fed into FIST producing a flood inundation map like the image below:
 
