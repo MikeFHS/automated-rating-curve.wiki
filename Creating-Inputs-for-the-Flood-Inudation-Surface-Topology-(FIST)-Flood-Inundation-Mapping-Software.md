@@ -40,6 +40,7 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 12. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
 13. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
+15. Thin_GeoJSON (bool): True/False of whether or not to filter the output GeoJSON.
 
 The output GeoJSON contains point features that look like the image below. It's not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size by using the Python function `json.dump()`.
 
