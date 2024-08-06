@@ -48,7 +48,12 @@ The output GeoJSON contains point features that look like the image below. It's 
 
 The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
 
-These points are fed into FIST producing a flood inundation map like the image below:
+By marking `Thin_GeoJSON = True`, the stream cells have been filtered in two ways that attempt to reduce the likelihood of outliers and reduce redundancy, these are:
+
+    1. Removes stream cells that have depths that are greater than 3 times the average depth for the stream reach
+    2. Removes stream cells that are within 50 meters of other streams and have water surface elevations that are within 0.05% of one another.
+
+The remaining stream cells are fed into FIST producing a flood inundation map like the image below:
 
 ![image](https://github.com/user-attachments/assets/942d8d66-6c7e-41ff-a98e-a3c23b62161b)
 
