@@ -16,7 +16,7 @@ The function `Curves_To_GeoJSON.Write_SEED_Data_To_File()` in the `Curves_To_Geo
 2. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 3. SEED_Point_File (str): The path to the file where you will store you SEED output. 
 
-Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your seed data output will look something like the image below:
+Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your SEED data output will look something like the image below:
 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
@@ -42,16 +42,16 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 15. Thin_GeoJSON (bool): True/False of whether or not to filter the output GeoJSON.
 
-The output GeoJSON contains point features that look like the image below. It's not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size by using the Python function `json.dump()`.
+The output GeoJSON contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a nd b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
 
 ![image](https://github.com/user-attachments/assets/1cc3a6e6-b55c-4899-a92e-2c169384a571)
 
 The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
 
-By marking `Thin_GeoJSON = True`, the stream cells have been filtered in two ways that attempt to reduce the likelihood of outliers and reduce redundancy, these are:
+Also, by marking `Thin_GeoJSON = True`, the stream cells have been filtered in two ways that attempt to reduce the likelihood of outliers and reduce redundancy, these are:
 
-    1. Removes stream cells that have depths that are greater than 3 times the average depth for the stream reach
-    2. Removes stream cells that are within 50 meters of other streams and have water surface elevations that are within 0.05% of one another.
+1. Removes stream cells that have depths that are greater than 3 times the average depth for the stream reach
+2. Removes stream cells that are within 50 meters of other streams and have water surface elevations that are within 0.05% of one another.
 
 The remaining stream cells are fed into FIST producing a flood inundation map like the image below:
 
