@@ -26,7 +26,7 @@ Here is a breakdown of what these values represent, each row in the CurveFile is
 
 You may wonder, "What has ARC done?", and that's a good question! 
 
-ARC has used [Manning's equation](https://www.weather.gov/aprfc/NormalDepthCalc) to solve for the various hydraulic outputs contained in the `CurveFile.csv` for each stream cell in your domain of interest. ARC solved Manning's equation once for each stream cell, using the max_flow_field value we supplied to it. ARC then divided that flow into 15 increments, reducing the original maximum flow by 1/15 each step of the way. For each of these flow increments, ARC again solved Manning's equation for each stream cell. The result is that for each stream cell, we have 15 separate sets of hydraulic outputs that Manning's equation produced. 
+ARC has used [Manning's equation](https://www.weather.gov/aprfc/NormalDepthCalc) to solve for the various hydraulic outputs contained in the `CurveFile.csv` for each stream cell in your domain of interest. ARC solved Manning's equation once for each stream cell, using the max_flow_field value we supplied to it. ARC then divided the resulting water surface elevation into 15 increments, reducing the original maximum water surface elevation by 1/15 each step of the way. For each of these water surface elevation increments, ARC again solved Manning's equation for each stream cell. The result is that for each stream cell, we have 15 separate sets of hydraulic outputs that Manning's equation produced. 
 
 From these 15 sets of solutions, ARC then fits a power function (e.g., $depth = a * streamflow^b$) to the data to produce the rating curves described by the a and b variables above in the `CurveFile.csv`. 
 
