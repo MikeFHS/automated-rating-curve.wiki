@@ -59,7 +59,7 @@ Using the stream vector is a faster way to determine SEED values and doesn't req
 11. SEED_Output_File (str): The file path and file name of the output shapefile that contains the SEED locations and the unique ID of the stream each represents.
 12. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
-The output GeoJSON from either the stream raster or stream vector workflow contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a nd b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
+The output GeoJSON from either the stream raster or stream vector workflow contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a and b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
 
 ![image](https://github.com/user-attachments/assets/244864e6-be89-4d85-82ef-5a53cbd928e9)
 
