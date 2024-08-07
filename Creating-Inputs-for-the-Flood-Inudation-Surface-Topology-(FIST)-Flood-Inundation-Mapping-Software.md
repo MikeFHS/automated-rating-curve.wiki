@@ -61,7 +61,7 @@ Using the stream vector is a faster way to determine SEED values and doesn't req
 
 The output GeoJSON from either the stream raster or stream vector workflow contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a nd b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
 
-![image](https://github.com/user-attachments/assets/1cc3a6e6-b55c-4899-a92e-2c169384a571)
+![image](https://github.com/user-attachments/assets/244864e6-be89-4d85-82ef-5a53cbd928e9)
 
 The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
 
