@@ -28,38 +28,34 @@ Once `Curves_To_GeoJSON.Write_SEED_Data_To_File()` has built the SEED file, the 
 
 The `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs:
 
-1. WatershedName (str): The name of the watershed or area of interest you're simulating.
-2. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
-3. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
-4. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
-5. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
-6. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
-7. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
-8. SEED_Lat (arr): An array of latitude float values read from the SEED file that describe the locations of SEED points in your domain of interest.
-9. SEED_Lon (arr): An array of longitude float values read from the SEED file that describe the locations of SEED points in your domain of interest.
-10. SEED_COMID (arr): An array of integers that are unique stream identifiers read from the SEED file that identify the streams in your domain of interest.
-11. SEED_r (arr): An array of integers that describe the row values read from the SEED file. These row values are the row where the SEED values are in the stream cell raster.
-12. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
-13. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
-14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
-15. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
+1. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
+2. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
+3. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+4. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
+5. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
+6. SEED_Lat (arr): An array of latitude float values read from the SEED file that describe the locations of SEED points in your domain of interest.
+7. SEED_Lon (arr): An array of longitude float values read from the SEED file that describe the locations of SEED points in your domain of interest.
+8. SEED_COMID (arr): An array of integers that are unique stream identifiers read from the SEED file that identify the streams in your domain of interest.
+9. SEED_r (arr): An array of integers that describe the row values read from the SEED file. These row values are the row where the SEED values are in the stream cell raster.
+10. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
+11. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
+12. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
+13. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
 Using the stream vector is a faster way to determine SEED values and doesn't require the extra step of building file to store the SEED locations. The function `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` will quickly find the SEED locations, using the stream vector network described in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs), and will identify the SEED locations in the resulting GeoJSON file. `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` relies on the Python library [Networkx](https://networkx.org/documentation/stable/index.html) (thank you ChatGPT) to identify all uppermost streams in your domain. The code then finds the uppermost coordinates of those uppermost stream reaches, which are our SEED locations.
 
 `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` requires the following inputs:
 
-1. WatershedName (str): The name of the watershed or area of interest you're simulating.
-2. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
-3. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
-4. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
-5. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
-6. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
-7. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
-8. StrmShp (str): The file path and file name of the vector shapefile of flowlines you used in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
-9. Stream_ID_Field (str): The field in the StrmShp that is the streams unique identifier.
-10. Downstream_ID_Field (str): The field in the StrmShp that is used to identify the stream downstream of the stream.
-11. SEED_Output_File (str): The file path and file name of the output shapefile that contains the SEED locations and the unique ID of the stream each represents.
-12. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
+1. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
+2. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
+3. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+4. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
+5. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
+6. StrmShp (str): The file path and file name of the vector shapefile of flowlines you used in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+7. Stream_ID_Field (str): The field in the StrmShp that is the streams unique identifier.
+8. Downstream_ID_Field (str): The field in the StrmShp that is used to identify the stream downstream of the stream.
+9. SEED_Output_File (str): The file path and file name of the output shapefile that contains the SEED locations and the unique ID of the stream each represents.
+10. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
 The output GeoJSON from either the stream raster or stream vector workflow contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a and b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
 
