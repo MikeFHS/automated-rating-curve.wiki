@@ -22,13 +22,11 @@ Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your SEED data 
 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
-The rows in this image describe the location of the furthest upstream stream cells for the streams in your simulation. FIST needs to know this information.
-
-Using the stream vector is a faster way to determine SEED values. 
+The rows in this image describe the location of the furthest upstream stream cells for the streams in your simulation. FIST needs to know this information. 
 
 Once `Curves_To_GeoJSON.Write_SEED_Data_To_File()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
 
-The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` inputs:
+The `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs:
 
 1. WatershedName (str): The name of the watershed or area of interest you're simulating.
 2. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
@@ -46,7 +44,20 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 15. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
-The output GeoJSON contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a nd b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
+Using the stream vector is a faster way to determine SEED values and doesn't require the extra step of building file to store the SEED locations. The function `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` will quickly find the SEED locations, using the stream vector network described in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs), and will identify the SEED locations in the resulting GeoJSON file. `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` requires the following inputs:
+
+1. WatershedName (str): The name of the watershed or area of interest you're simulating.
+2. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
+3. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
+4. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+5. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
+6. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
+7. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
+8. StrmShp
+9. SEED_Output_File
+10. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
+
+The output GeoJSON from either the stream raster or stream vector workflow contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a nd b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
 
 ![image](https://github.com/user-attachments/assets/1cc3a6e6-b55c-4899-a92e-2c169384a571)
 
