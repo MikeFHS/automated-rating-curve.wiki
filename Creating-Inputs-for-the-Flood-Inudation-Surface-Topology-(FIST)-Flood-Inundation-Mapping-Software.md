@@ -55,7 +55,7 @@ Using the stream vector is a faster way to determine SEED values and doesn't req
 5. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 6. OutGeoJSON_File (str): The path to the GeoJSON file that will be used as input into the FIST model.
 7. OutProjection (str): The string describing the output coordinate system of of the GeoJSON file (e.g., "EPSG:4269").
-8. StrmShp (str): The file path and file name of the vector shapefile of flowlines.
+8. StrmShp (str): The file path and file name of the vector shapefile of flowlines you used in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 9. Stream_ID_Field (str): The field in the StrmShp that is the streams unique identifier.
 10. Downstream_ID_Field (str): The field in the StrmShp that is used to identify the stream downstream of the stream.
 11. SEED_Output_File (str): The file path and file name of the output shapefile that contains the SEED locations and the unique ID of the stream each represents.
