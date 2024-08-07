@@ -1,14 +1,16 @@
-Once you have ARC output, mainly your `Curvefile.csv`, we can use this to create flood inundation maps. 
+Once you have ARC output, mainly your `Curvefile.csv`, we can use this to create flood inundation maps. One option is to use the FIST software.
 
-For the same stream network you used to create your `CurveFile.csv`, you'll also need to retrieve the streamflow's you'll want to use for your FIST simulation and a means to convert those into inputs for your simulation. For instance, you may want to download the latest [GEOGLOWS ECMWF forecast](http://geoglows-v2-forecasts.s3-website-us-west-2.amazonaws.com/) and simulate the mean of the this forecast ensemble. For FIST, the streamflow input will need to be in the same format you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
+For the same stream network you used to create your `CurveFile.csv`, you'll also need to retrieve the streamflow's you'll want to use for your FIST simulation and a means to convert those into inputs for your simulation. For instance, you may want to download the latest [GEOGLOWS ECMWF forecast](http://geoglows-v2-forecasts.s3-website-us-west-2.amazonaws.com/) and simulate the mean of the this forecast ensemble. For FIST, the streamflow input will need to be in the same format you generated in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC) but have just one streamflow value for each stream reach. 
 
 To create the inputs for FIST, the Python script `Curves_to_GeoJSON.py` was created. The script does two things. 
 
-1. Builds the SEED dataset which determines the upstream extents of the stream raster shapefile we built in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
+1. Builds the SEED dataset which determines the upstream extents of the model domain. 
 
 2. Creates a GeoJSON file that will be used by FIST to simulate flood inundation. 
 
-The process of creating the SEED dataset can be quite a slow process but it is only required before the first simulation. Once the "SEED_Points.txt" file is built, the script can by-pass creating the file and just read it into memory instead.
+`Curves_to_GeoJSON.py` has two options for determining SEED locations, a stream raster based methodology and a stream vector based methodology.
+
+The process of creating the SEED dataset with a stream raster can be quite a slow process but it is only required before the first simulation. Once the "SEED_Points.txt" file is built, the script can by-pass creating the file and just read it into memory instead.
 
 The function `Curves_To_GeoJSON.Write_SEED_Data_To_File()` in the `Curves_To_GeoJSON.py` script provides us the ability to create the SEED dataset. It has three inputs:
 
@@ -21,6 +23,8 @@ Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your SEED data 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
 The rows in this image describe the location of the furthest upstream stream cells for the streams in your simulation. FIST needs to know this information.
+
+Using the stream vector is a faster way to determine SEED values. 
 
 Once `Curves_To_GeoJSON.Write_SEED_Data_To_File()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
 
