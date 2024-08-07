@@ -76,7 +76,7 @@ The remaining stream cells are fed into FIST producing a flood inundation map li
 
 If you're following along with the Shields River test case, an example "COMID_Q_File" containing a streamflow forecast can be found [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=drive_link) in the "714_ExampleForecast" folder.
 
-Try running this test case on your own using [example_step4.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/example_step4.py) on your local machine using the test case data provided above and the data you produced in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs) and [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). Make sure that example_step4.py remains the "automated-rating-curve" directory on your local machine. 
+Try running this test case on your own using [example_step4.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/example_step4.py) on your local machine using the test case data provided above and the data you produced in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs) and [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). Make sure that example_step4.py remains the "automated-rating-curve" directory on your local machine. The example_step4.py assumes we're using the vector methodology we discussed above. 
 
 
 
