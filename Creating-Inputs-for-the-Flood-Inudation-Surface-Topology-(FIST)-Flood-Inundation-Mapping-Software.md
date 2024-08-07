@@ -40,7 +40,7 @@ The `Curves_To_GeoJSON.Run_Main_REDUCED_Curve_to_GEOJSON_Program()` then takes t
 12. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
 13. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
 14. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
-15. Thin_GeoJSON (bool): True/False of whether or not to filter the output GeoJSON.
+15. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
 The output GeoJSON contains point features that look like the image below. These points are stream cell locations from the CurveParam_File where the a nd b parameters have been paired with a streamflow to estimate the water surface elevation. This is not a very pretty file, but the unnecessary spacing has been removed from the GeoJSON to reduce the file size.
 
@@ -48,7 +48,7 @@ The output GeoJSON contains point features that look like the image below. These
 
 The points in the SEED dataset will be marked as "SEED": "1" in the GeoJSON file. FIST utilizes the water surface elevation ("WaterSurfaceElev_m" in the GeoJSON) and the location of the stream cell from the GeoJSON to produce a flood inundation map. 
 
-Also, by marking `Thin_GeoJSON = True`, the stream cells have been filtered in two ways that attempt to reduce the likelihood of outliers and reduce redundancy, these are:
+Also, by marking `Thin_Output = True`, the stream cells have been filtered in two ways that attempt to reduce the likelihood of outliers and reduce redundancy, these are:
 
 1. Removes stream cells that have depths that are greater than 3 times the average depth for the stream reach
 2. Removes stream cells that are within 50 meters of other streams and have water surface elevations that are within 0.05% of one another.
