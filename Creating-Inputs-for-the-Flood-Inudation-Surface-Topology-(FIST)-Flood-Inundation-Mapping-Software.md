@@ -16,7 +16,7 @@ The function `Curves_To_GeoJSON.Write_SEED_Data_To_File()` in the `Curves_To_Geo
 
 1. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
 2. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
-3. SEED_Point_File (str): The path to the file where you will store you SEED output. 
+3. SEED_Point_File (str): The path to the file where you will store you SEED output. An empty FIST directory was set up in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs) as a place to stash this file. 
 
 Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your SEED data output will look something like the image below:
 
