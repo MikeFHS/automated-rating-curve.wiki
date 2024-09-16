@@ -1,5 +1,7 @@
 Once we have a streamflow dataset handy, we need to get to producing ARC's geospatial inputs and it's input file. 
 
+Please ensure that the geospatial data you're using is in the same coordinate system and that the coordinate system is a geographic coordinate system such as the North American Datum of 1983 (NAD83) or World Geodetic System 1984 (WGS84). 
+
 It's important to remember that while we are inputting vector data, such our flowline shapefile, ARC requires all inputs to be raster and to share a common grid structure. 
 
 The geospatial inputs that ARC requires are:
