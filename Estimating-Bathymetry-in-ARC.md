@@ -1,0 +1,21 @@
+ARC employs two methods for estimating bathymetry. ARC assumes that all bathymetry it estimates is a trapezoidal shape. The logic below applies to each stream cell in the modeled domain. 
+
+1. The first bathymetry estimation technique uses an estimate of water surface elevation (WSE) and a baseflow estimate. This method assumes that the WSE in the DEM for the stream cell is below the bankfull WSE and thus, uses a baseflow estimate when creating the bathymetry. For instance, we've used the 50th percentile of the GEOGLOWS ECWMF Streamflow Service's flow duration curve as an approximate baseflow in the past. 
+2. The second bathymetry estimation technique uses an estimate bank elevations and a channel forming discharge. This method assumes that the minimum bank elevation for the stream cell is the bankfull elevation and thus, the discharge ARC utilizes should be a representative channel forming discharge. For instance, we've used the 2-year annual recurrence interval discharge from the GEOGLOWS ECWMF Streamflow Service as an approximate channel forming discharge in the past. 
+
+In either instance, ARC has to find the banks of the stream to perform its bathymetry estimation. ARC seeks to find the banks of each stream cell’s cross section using a sequential, three tiered approach. 
+
+1.  First, if the stream cell was within land cover dataset's designated water land use class, starting at the stream cell and working outward in the cross-section, ARC looks laterally in the cross-section and determines where the continuous water land use classification ends. The cell where the water land use ends is determined to be the location of the banks.
+2.  Second, if using land cover methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section.
+3.  Third, if the width-to-depth ratio fails to determine the banks of the cross-section, ARC assesses change in elevation moving laterally from the stream cell outward in the cross-section on the left and right side of the cross-section. ARC smoothes the cross-section elevations using a Savitzky-Golay filter (Savitzky and Golay, 1964; SciPy, 2024) and then determines where in the cross-section the change in elevation decreases and uses this point in the cross-section as the stream banks.
+
+References
+
+Copeland, R. R., Biedenharn, D. S., & Fischenich, J. C. (2000). Channel-Forming Discharge. https://erdc-library.erdc.dren.mil/server/api/core/bitstreams/81b728f8-6ea7-4ef8-e053-411ac80adeb3/content
+
+Knighton, D. (1984). Fluvial Forms and Processes. Edward Arnold.
+
+Savitzky, A., & Golay, M. J. E. (1964). Smoothing and Differentiation of Data by Simplified Least Squares Procedures. Analytical Chemistry, 36(8), 1627–1639. https://doi.org/10.1021/ac60214a047
+
+SciPy. (2024). savgol_filter. https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.savgol_filter.html 
+
