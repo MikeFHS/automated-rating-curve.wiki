@@ -8,14 +8,14 @@ ARC employs two methods for estimating bathymetry. ARC assumes that all bathymet
 
 ![image](https://github.com/user-attachments/assets/af7fa153-e0c1-4c4d-a0e3-b6910644cc0d)
 
-In either instance, ARC has to find the banks of the stream to perform its bathymetry estimation. ARC seeks to find the banks of each stream cell’s cross section using a sequential, three tiered approach. 
+In either instance, ARC has to find the banks of the stream to perform its bathymetry estimation. ARC seeks to find the banks of each stream cell’s cross section using a sequential, three tiered approach. If the third approach fails, ARC cannot estimate a bathymetry. 
 
 1.  First, if the stream cell was within land cover dataset's designated water land use class, starting at the stream cell and working outward in the cross-section, ARC looks laterally in the cross-section and determines where the continuous water land use classification ends. The cell where the water land use ends is determined to be the location of the banks. The image below depicts the location of a stream (green line) flowing through a land cover designated as water. In this case, the location where the water ends will be used to define the banks of the stream.
 
 ![image](https://github.com/user-attachments/assets/b1e28ac8-f103-4837-8292-f897fc08d1d0)
 
 
-2.  Second, if using land cover methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000) illustrates this process.
+2.  Second, if using land cover methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000), illustrates this process.
 
 ![image](https://github.com/user-attachments/assets/857afd82-7aca-4e25-a85f-4a52740d52fb)
 
