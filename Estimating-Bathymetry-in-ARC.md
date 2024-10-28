@@ -24,7 +24,8 @@ In either instance, ARC has to find the banks of the stream to perform its bathy
 In order to remove potential outliers, if any of the above options generate a thalweg depth that was >= 25 m, the same order of operations to find the banks is applied. If ARC reaches a point where either a bathymetry could not be estimated or the bathymetry creates a thalweg depth >= 25 m, no bathymetry is estimated for the stream cell.  The resulting bathymetry is then burned into the cross-section, using the elevation of the stream cell or the minimum stream bank height and the depth of the estimated bathymetry. 
 
 All that being said, hopefully you're still with us and not drooling on your keyboard! In order to use either the WSE or bank elevations in ARC, we've added the argument **Bathy_Use_Banks** to the ARC code. To use the bank elevations, make sure that you specify **Bathy_Use_Banks** as **True** in your ARC input file. ARC will default to this value being False if it is not specified and will use the WSE methodology instead. In either case, you will need to specify either a baseflow or channel forming discharge when you estimate bathymetry. These two values are typically not the same.
-References
+
+# **References**
 
 Copeland, R. R., Biedenharn, D. S., & Fischenich, J. C. (2000). Channel-Forming Discharge. https://erdc-library.erdc.dren.mil/server/api/core/bitstreams/81b728f8-6ea7-4ef8-e053-411ac80adeb3/content
 
