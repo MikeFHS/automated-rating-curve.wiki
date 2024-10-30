@@ -1,5 +1,7 @@
 ARC employs two methods for estimating bathymetry. ARC assumes that all bathymetry it estimates is a trapezoidal shape. The logic below applies to each stream cell in the modeled domain. 
 
+# **Banks or Water Surface Elevation**
+
 1. The first bathymetry estimation technique uses an estimate of water surface elevation (WSE) and a baseflow estimate. This method assumes that the WSE in the DEM for the stream cell is below the bankfull WSE and thus, uses a baseflow estimate when creating the bathymetry. For instance, we've used the 50th percentile of the GEOGLOWS ECWMF Streamflow Service's flow duration curve as an approximate baseflow in the past. The figure below of a cross-section of the channel from the DEM describes this scenario.
 
 ![image](https://github.com/user-attachments/assets/f5352c93-d9a5-4e87-b2d2-40ba64517eea)
@@ -7,6 +9,8 @@ ARC employs two methods for estimating bathymetry. ARC assumes that all bathymet
 2. The second bathymetry estimation technique uses an estimate bank elevations and a channel forming discharge. This method assumes that the minimum bank elevation for the stream cell is the bankfull elevation and thus, the discharge ARC utilizes should be a representative channel forming discharge. For instance, we've used the 2-year annual recurrence interval discharge from the GEOGLOWS ECWMF Streamflow Service as an approximate channel forming discharge in the past. The figure below of a cross-section of the channel from the DEM describes this scenario. 
 
 ![image](https://github.com/user-attachments/assets/af7fa153-e0c1-4c4d-a0e3-b6910644cc0d)
+
+# [**Discovering the Waterfront**](https://music.youtube.com/watch?v=7vOclgxKkic)
 
 In either instance, ARC has to find the banks of the stream to perform its bathymetry estimation. ARC seeks to find the banks of each stream cell’s cross section using a sequential, three tiered approach. If the third approach fails, ARC cannot estimate a bathymetry. 
 
