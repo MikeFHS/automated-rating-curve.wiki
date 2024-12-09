@@ -29,9 +29,7 @@ Here are the arguments for `process_geospatial_data.Process_ARC_Geospatial_Data(
 
 The streamline data you use in your ARC simulation will need to be same that you used to create your flow inputs in [Step 1](https://github.com/MikeFHS/automated-rating-curve/wiki/Formatting-Streamflow-Data-for-ARC). 
 
-Once the script is ran, you should be ready to run your ARC simulation. `process_geospatial_data.py` will let you know its ready by sending the message below. 
-
-![image](https://github.com/user-attachments/assets/4616432a-01dc-4e8f-8474-4244a9f9e309)
+Once the script is ran, you should be ready to run your ARC simulation.
 
 A test case for the Shields River watershed in Montana, with the "DEM", "LandCover", and "StrmShp" inputs can be accessed [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing). 
 
