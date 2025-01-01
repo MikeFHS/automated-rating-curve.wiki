@@ -30,7 +30,7 @@ Once `Write_SEED_Data_To_File()` has built the SEED file, the function `GetSEED_
 
 The `Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `See example_step4.py for how to run this function from a separate Python script.
 
-Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs are:
+`Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs are:
 
 1. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
 2. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
@@ -44,7 +44,7 @@ Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs are:
 10. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
 11. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
-Using the stream vector is a faster way to determine SEED values and doesn't require the extra step of building file to store the SEED locations. The function `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` will quickly find the SEED locations, using the stream vector network described in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs), and will identify the SEED locations in the resulting GeoJSON file. `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` relies on the Python library [Networkx](https://networkx.org/documentation/stable/index.html) (thank you ChatGPT) to identify all uppermost streams in your domain. The code then finds the uppermost coordinates of those uppermost stream reaches, which are our SEED locations.
+Using the stream vector is a faster way to determine SEED values and doesn't require the extra step of building file to store the SEED locations. The function `Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` will quickly find the SEED locations, using the stream vector network described in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs), and will identify the SEED locations in the resulting GeoJSON file. `Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` relies on the Python library [Networkx](https://networkx.org/documentation/stable/index.html) (thank you ChatGPT) to identify all uppermost streams in your domain. The code then finds the uppermost coordinates of those uppermost stream reaches, which are our SEED locations.
 
 `Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` requires the following inputs:
 
