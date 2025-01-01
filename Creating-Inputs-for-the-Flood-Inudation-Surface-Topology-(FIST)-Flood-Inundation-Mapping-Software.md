@@ -74,6 +74,8 @@ The remaining stream cells are fed into FIST producing a flood inundation map li
 
 ![image](https://github.com/user-attachments/assets/942d8d66-6c7e-41ff-a98e-a3c23b62161b)
 
+`Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()`can be called using an independent Python script, like in example_step4.py, or via command line. If you choose to use the command line, type `curve-to-geojson-stream-vector -h` into the command line for additional instructions.
+
 If you're following along with the Shields River test case, an example "COMID_Q_File" containing a streamflow forecast can be found [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=drive_link) in the "714_ExampleForecast" folder.
 
 Try running this test case on your own using [example_step4.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/example_step4.py) on your local machine using the test case data provided above and the data you produced in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs) and [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). Make sure that example_step4.py remains the "automated-rating-curve" directory on your local machine. The example_step4.py assumes we're using the vector methodology we discussed above. 
