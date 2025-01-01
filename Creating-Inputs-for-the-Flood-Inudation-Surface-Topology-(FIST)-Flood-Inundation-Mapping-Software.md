@@ -12,21 +12,25 @@ To create the inputs for FIST, the Python script `Curves_to_GeoJSON.py` was crea
 
 The process of creating the SEED dataset with a stream raster can be quite a slow process but it is only required before the first simulation. Once the "SEED_Points.txt" file is built, the script can by-pass creating the file and just read it into memory instead.
 
-The function `Curves_To_GeoJSON.Write_SEED_Data_To_File()` in the `Curves_To_GeoJSON.py` script provides us the ability to create the SEED dataset. It has three inputs:
+The function `Write_SEED_Data_To_File()` in the `Curves_To_GeoJSON.py` script provides us the ability to create the SEED dataset. It has three inputs:
 
 1. STRM_Raster_File (str): The path to the stream raster that you created as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
 2. DEM_Raster_File (str): The path to the DEM raster that you used as input for ARC in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs).
 3. SEED_Point_File (str): The path to the file where you will store you SEED output. An empty FIST directory was set up in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs) as a place to stash this file. 
 
-Once you simulate `Curves_To_GeoJSON.Write_SEED_Data_To_File()`, your SEED data output will look something like the image below:
+`Write_SEED_Data_To_File()` can be called using an independent Python script, like in example_step4.py, or via command line. If you choose to use the command line, type `write-seed-stream-raster -h` into the command line for additional instructions.
+
+Once you simulate `Write_SEED_Data_To_File()`, your SEED data output will look something like the image below:
 
 ![image](https://github.com/user-attachments/assets/a1c140e9-5dfa-4256-ace5-42ba2e85bb1e)
 
 The rows in this image describe the location of the furthest upstream stream cells for the streams in your simulation. FIST needs to know this information. 
 
-Once `Curves_To_GeoJSON.Write_SEED_Data_To_File()` has built the SEED file, the function `Curves_To_GeoJSON.GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. 
+Once `Write_SEED_Data_To_File()` has built the SEED file, the function `GetSEED_Data_From_File()` can be used to read in your SEED file and thus by-pass the tedious processing needed to create the file. See example_step4.py for how to run this function from a separate Python script. 
 
-The `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs:
+The `Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then takes the SEED information and other inputs, and uses this to create GeoJSON files that will be input into FIST. Here are the `See example_step4.py for how to run this function from a separate Python script.
+
+Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` inputs are:
 
 1. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
 2. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
@@ -42,7 +46,7 @@ The `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then t
 
 Using the stream vector is a faster way to determine SEED values and doesn't require the extra step of building file to store the SEED locations. The function `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` will quickly find the SEED locations, using the stream vector network described in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs), and will identify the SEED locations in the resulting GeoJSON file. `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` relies on the Python library [Networkx](https://networkx.org/documentation/stable/index.html) (thank you ChatGPT) to identify all uppermost streams in your domain. The code then finds the uppermost coordinates of those uppermost stream reaches, which are our SEED locations.
 
-`Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` requires the following inputs:
+`Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` requires the following inputs:
 
 1. CurveParam_File (str): The CurveFile.csv you created in [Step 3](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs).
 2. COMID_Q_File (str): The file containing the unique ID and streamflow for your area of interest that you intend to simulate flood inundation for using FIST.
