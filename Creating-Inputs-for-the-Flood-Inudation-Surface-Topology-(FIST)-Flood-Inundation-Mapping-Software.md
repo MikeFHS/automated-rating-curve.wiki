@@ -38,9 +38,7 @@ The `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` then t
 8. SEED_COMID (arr): An array of integers that are unique stream identifiers read from the SEED file that identify the streams in your domain of interest.
 9. SEED_r (arr): An array of integers that describe the row values read from the SEED file. These row values are the row where the SEED values are in the stream cell raster.
 10. SEED_c (arr): An array of integers that describe the column values read from the SEED file. These column values are the column where the SEED values are in the stream cell raster.
-11. SEED_MinElev (arr): An array of float values representing the minimum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
-12. SEED_MaxElev (arr): An array of float values representing the maximum elevation taken from the DEM_Raster_File for the stream cells that comprise the stream reach.
-13. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
+11. Thin_Output (bool): True/False of whether or not to filter the output GeoJSON.
 
 Using the stream vector is a faster way to determine SEED values and doesn't require the extra step of building file to store the SEED locations. The function `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` will quickly find the SEED locations, using the stream vector network described in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs), and will identify the SEED locations in the resulting GeoJSON file. `Curves_To_GeoJSON.Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` relies on the Python library [Networkx](https://networkx.org/documentation/stable/index.html) (thank you ChatGPT) to identify all uppermost streams in your domain. The code then finds the uppermost coordinates of those uppermost stream reaches, which are our SEED locations.
 
