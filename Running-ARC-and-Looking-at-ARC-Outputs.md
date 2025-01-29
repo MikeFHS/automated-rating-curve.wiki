@@ -1,4 +1,4 @@
-Now let's run ARC. [Here](https://github.com/MikeFHS/automated-rating-curve/blob/main/src/arc/example_step3.py) is a script that illustrates how ARC runs. 
+Now let's run ARC. [Here](https://github.com/MikeFHS/automated-rating-curve/blob/main/examples/example_step3.py) is a script that illustrates how ARC runs. 
 
 The only argument that needs to pass to the `Arc.run()` function is a path to your ARC input file. The file will be the "ARC_InputFiles\ARC_Input_File.txt" that you created in [Step 2](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs). 
 
