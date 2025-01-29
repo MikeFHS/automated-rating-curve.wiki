@@ -29,7 +29,7 @@ The resulting streamflow is used by ARC user to define a baseflow, for bathymetr
 
 [Here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=sharing) is a shared folder that contains test data for the Shields River in Montana. The "NetCDF_RecurrenceInterval_File_Path" corresponds to "returnperiods_714.nc" in the "714_ReturnPeriods" shared folder. The "NetCDF_Historical_Folder" corresponds to "714_HistoricFlows" in the shared folder. These data were downloaded from the [GEOGLOWS ECMWF Streamflow Service](https://geoglows.ecmwf.int/). 
 
-Try running this test case on your own using [example_step1.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/src/arc/example_step1.py) on your local machine using the test case data provided above. Make sure that example_step1.py remains the "automated-rating-curve" directory on your local machine.
+Try running this test case on your own using [example_step1.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/examples/example_step1.py) on your local machine using the test case data provided above. 
 
 Once you've got an output csv (the "Outfile_file_path" file), lets proceed to Step 2: [Processing ARC Geospatial Inputs](https://github.com/MikeFHS/automated-rating-curve/wiki/Processing-ARC-Geospatial-Inputs)
 
