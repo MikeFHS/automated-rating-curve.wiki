@@ -6,3 +6,5 @@ Welcome to the Automated Rated Curve (ARC) wiki! Here, we will give you step-by-
 4. [Creating Inputs for the Flood Inudation Surface Topology (FIST) Flood Inundation Mapping Software](https://github.com/MikeFHS/automated-rating-curve/wiki/Creating-Inputs-for-the-Flood-Inudation-Surface-Topology-(FIST)-Flood-Inundation-Mapping-Software)
 
 Here is also a breakdown on [the two methodologies employed to estimate bathymetry in ARC](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC).
+
+Here is a breakdown of [all the arguments found in the input file that tell ARC how to operate](https://github.com/MikeFHS/automated-rating-curve/wiki/ARC-Input-File-Arguments). 
