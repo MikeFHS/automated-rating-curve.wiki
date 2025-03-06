@@ -76,7 +76,7 @@ The remaining stream cells are fed into FIST producing a flood inundation map li
 
 `Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()`can be called using an independent Python script, like in [example_step4.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/examples/example_step4.py), or via command line. If you choose to use the command line, type `curve-to-geojson-stream-vector -h` into the command line for additional instructions.
 
-If you prefer to use the `VDT_Database.txt` to create your GeoJSON input, the functions `Run_Main_VDT_to_GEOJSON_Program_Stream_Raster` and `Run_Main_VDT_to_GEOJSON_Program_Stream_Vector` can be ran just like `Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` and `Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` are but pointed to the `VDT_Database.txt` instead of the `CurveFile.csv`.
+If you prefer to use the `VDT_Database.txt` to create your GeoJSON input, the functions `Run_Main_VDT_to_GEOJSON_Program_Stream_Raster()` and `Run_Main_VDT_to_GEOJSON_Program_Stream_Vector()` can be ran just like `Run_Main_Curve_to_GEOJSON_Program_Stream_Raster()` and `Run_Main_Curve_to_GEOJSON_Program_Stream_Vector()` are but pointed to the `VDT_Database.txt` instead of the `CurveFile.csv`.
 
 If you're following along with the Shields River test case, an example "COMID_Q_File" containing a streamflow forecast can be found [here](https://drive.google.com/drive/folders/1xJkZoY3xoUAcLjODHUINJcS4pk7ljyCr?usp=drive_link) in the "714_ExampleForecast" folder.
 
