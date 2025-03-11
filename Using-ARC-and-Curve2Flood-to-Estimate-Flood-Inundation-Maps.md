@@ -1,5 +1,27 @@
-In October 2016, Hurricane Matthew brought devasting floods to North Carolina. The Neuse River near Goldsboro, North Carolina was one such location that experienced tremendous flooding.
+In October 2016, Hurricane Matthew brought devasting floods to the Carolinas. The Neuse River near Goldsboro, North Carolina was one such location that experienced tremendous flooding.
 
-Using streamflow from the retrospective simulations of the National Water Model (NWM) version 3.0, ARC, and Curve2Flood, we can provide an estimate of flooding that this community experienced. 
+Using streamflow from the [retrospective simulations of the National Water Model (NWM) version 3.0](https://registry.opendata.aws/nwm-archive/), ARC, and Curve2Flood, we can provide an estimate of flooding that this community experienced. 
 
-In [this Google Drive](https://drive.google.com/drive/folders/1hPwoo1jKDoBKTCwTTN5J7eEDxfHJCnvX?usp=sharing), you can find the inputs necessary to run this simulation.  
+We can then take remotely sensed flood inundation maps and see how our simulations performed.
+
+Here are the steps we will take to get our flood inundation maps.
+
+1. In [this Google Drive](https://drive.google.com/drive/folders/1hPwoo1jKDoBKTCwTTN5J7eEDxfHJCnvX?usp=sharing), you can find the inputs necessary to run this simulation. Please download these.  
+
+2. Install ARC using the README instructions at the bottom of [this page](https://github.com/MikeFHS/automated-rating-curve).
+
+3. Using the Conda environment you set up in Step 2, install Curve2Flood using the README instructions at the bottom of [this page](https://github.com/MikeFHS/curve2flood). 
+
+4. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.
+
+5. Open or navigate to the command window you are using to run Miniconda, activate your Conda environment.
+
+6. Now let's first run our ARC simulation by typing the command below into your prompt:
+
+`bash
+arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
+`
+
+If ARC begins to run successfully, you should see a progress bar beginning to fill. The outputs of this are simulation will be in your VDT folder. These are the VDT_Database and ARC_Curvefile, which are described [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
+
+7. Once your ARC simulation ceases, we are now going to run Curve2Flood
