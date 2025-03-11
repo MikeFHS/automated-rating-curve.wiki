@@ -52,5 +52,13 @@ Now, finally, we can create some flood inundation maps. To do this, let's open t
 `bash
 curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt"
 `
-
 3. Repeat Step 1, then Step 2, for the "oct9_8am.csv", "oct12_3pm.csv", and "oct13_1pm.csv" streamflows.
+
+# Compare Results to Observations
+Remember this famous quote, ["All models are wrong, but some are useful"](https://en.wikipedia.org/wiki/All_models_are_wrong)?
+
+Maybe not, but that quote summarizes how our computer models are never going to totally reflect reality. 
+
+However, let's see how well our flood maps reflect reality.
+
+To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods.  
