@@ -33,5 +33,6 @@ The `VDT_Database.txt` file stores those 15 sets of solutions and looks like thi
 
 ![image](https://github.com/user-attachments/assets/efc2e991-c37e-47a1-8c8b-88fd7bb04587)
 
+The q_* values represent the discharge in cubic meters per second, the v_* values represent the cross-sectional average velocity in meters per second, t_* values represent the top-width of the stream in meters, and the wse_* values represent the water surface elevation of the stream, in meters above the datum of your digital elevation model (DEM). 
 
 If you're using the Shields Test Case, once you have a `CurveFile.csv` then let's proceed to Step 4: [Creating Inputs for the Flood Inundation Surface Topology (FIST) Flood Inundation Mapping Software](https://github.com/MikeFHS/automated-rating-curve/wiki/Creating-Inputs-for-the-Flood-Inudation-Surface-Topology-(FIST)-Flood-Inundation-Mapping-Software).
