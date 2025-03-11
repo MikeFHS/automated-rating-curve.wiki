@@ -6,6 +6,8 @@ We can then take remotely sensed flood inundation maps and see how our simulatio
 
 Here are the steps we will take to get our flood inundation maps.
 
+# Set Things Up
+
 1. In [this Google Drive](https://drive.google.com/drive/folders/1hPwoo1jKDoBKTCwTTN5J7eEDxfHJCnvX?usp=sharing), you can find the inputs necessary to run this simulation. Please download these.  
 
 2. Install ARC using the README instructions at the bottom of [this page](https://github.com/MikeFHS/automated-rating-curve).
@@ -15,6 +17,8 @@ Here are the steps we will take to get our flood inundation maps.
 4. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.
 
 5. Open or navigate to the command window you are using to run Miniconda, activate your Conda environment.
+
+# Running ARC
 
 6. Now let's first run our ARC simulation by typing the command below into your prompt:
 
@@ -27,5 +31,7 @@ If ARC begins to run successfully, you should see a progress bar beginning to fi
 In your Bathymetry folder, the outputs are your ARC Bathymetry tif file, which can be opened in the GIS of your choice and represent the two-dimensional profile for bathymetry that ARC was able to estimate for our modeling domain. A description of how ARC estimates bathymetry can be found [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC). 
 
 In your VDT folder, the outputs are the VDT_Database and ARC_Curvefile, which are described [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
+
+# Running Curve2Flood, The First Time
 
 7. Once your ARC simulation ceases, we are now going to run Curve2Flood
