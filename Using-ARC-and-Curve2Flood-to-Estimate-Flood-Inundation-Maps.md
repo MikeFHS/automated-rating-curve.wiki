@@ -62,3 +62,7 @@ Maybe not, but that quote summarizes how our computer models are never going to 
 However, let's see how well our flood maps reflect reality.
 
 To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods.  
+
+To do this, were going to use a simple but popular and effective metric for evaluating flood inundation maps called the Critical Success Index (CSI). 
+
+
