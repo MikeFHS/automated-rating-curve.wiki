@@ -38,11 +38,19 @@ In your VDT folder, the outputs are the VDT_Database.txt and ARC_Curvefile.csv, 
 Once your ARC simulation ceases, we are now going to run Curve2Flood to "burn" or "smooth" the ARC bathymetry into the source digital elevation model (DEM). This can be done by running the command below in the same terminal where you ran ARC.
 
 `bash
-arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
+curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 `
 Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
 
 # Running Curve2Flood, The Second Time, and Again, And Again, And...
 Now, finally, we can create some flood inundation maps. To do this, let's open the "ARC_InputFiles\ARC_Input_File_Bathy.txt" file. Again, make sure the paths are pointing to the files on your machine. But we are going to make a few more changes.
 
-1. 
+1. In "ARC_InputFiles\ARC_Input_File_Bathy.txt", lets point the "Comid_Flow_File" argument to the "flood_event_hydrographs\oct9_5am.csv" streamflow and name "OutFLD" the "oct9_5am.tif". 
+
+2. Now let's simulate the flood inundation with Curve2Flood by issuing the following command in your command prompt:
+
+`bash
+curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt"
+`
+
+3. Repeat Step 1, then Step 2, for the "oct9_8am.csv", "oct12_3pm.csv", and "oct13_1pm.csv" streamflows.
