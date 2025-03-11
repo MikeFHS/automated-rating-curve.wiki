@@ -42,7 +42,7 @@ curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 `
 Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
 
-# Running Curve2Flood, The Second Time, and Again, And Again, And...
+# Running Curve2Flood, The Second Time, and Again, And Again, And Again...
 Now, finally, we can create some flood inundation maps. To do this, let's open the "ARC_InputFiles\ARC_Input_File_Bathy.txt" file. Again, make sure the paths are pointing to the files on your machine. But we are going to make a few more changes.
 
 1. In "ARC_InputFiles\ARC_Input_File_Bathy.txt", lets point the "Comid_Flow_File" argument to the "flood_event_hydrographs\oct9_5am.csv" streamflow and name "OutFLD" the "oct9_5am.tif". 
