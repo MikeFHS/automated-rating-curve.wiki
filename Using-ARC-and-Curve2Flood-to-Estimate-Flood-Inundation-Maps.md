@@ -22,6 +22,10 @@ Here are the steps we will take to get our flood inundation maps.
 arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 `
 
-If ARC begins to run successfully, you should see a progress bar beginning to fill. The outputs of this are simulation will be in your VDT folder. These are the VDT_Database and ARC_Curvefile, which are described [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
+If ARC begins to run successfully, you should see a progress bar beginning to fill. The outputs of this are simulation will be in your Bathymetry and VDT folder. 
+
+In your Bathymetry folder, the outputs are your ARC Bathymetry tif file, which can be opened in the GIS of your choice and represent the two-dimensional profile for bathymetry that ARC was able to estimate for our modeling domain. A description of how ARC estimates bathymetry can be found [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC). 
+
+In your VDT folder, the outputs are the VDT_Database and ARC_Curvefile, which are described [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
 
 7. Once your ARC simulation ceases, we are now going to run Curve2Flood
