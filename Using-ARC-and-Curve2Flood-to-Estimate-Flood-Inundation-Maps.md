@@ -20,7 +20,7 @@ Here are the steps we will take to get our flood inundation maps.
 
 # Running ARC
 
-6. Now let's first run our ARC simulation by typing the command below into your prompt:
+Now let's first run our ARC simulation by typing the command below into your prompt:
 
 `bash
 arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
@@ -28,10 +28,16 @@ arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 
 If ARC begins to run successfully, you should see a progress bar beginning to fill. The outputs of this are simulation will be in your Bathymetry and VDT folder. 
 
-In your Bathymetry folder, the outputs are your ARC Bathymetry tif file, which can be opened in the GIS of your choice and represent the two-dimensional profile for bathymetry that ARC was able to estimate for our modeling domain. A description of how ARC estimates bathymetry can be found [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC). 
+In your Bathymetry folder, the outputs are your ARC_Bathy.tif file, which can be opened in the GIS of your choice and represent the two-dimensional profile for bathymetry that ARC was able to estimate for our modeling domain. A description of how ARC estimates bathymetry can be found [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC). 
 
-In your VDT folder, the outputs are the VDT_Database and ARC_Curvefile, which are described [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
+In your VDT folder, the outputs are the VDT_Database.txt and ARC_Curvefile.csv, which are described [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Running-ARC-and-Looking-at-ARC-Outputs). 
 
 # Running Curve2Flood, The First Time
+Once your ARC simulation ceases, we are now going to run Curve2Flood to "burn" or "smooth" the ARC bathymetry into the source digital elevation model (DEM). This can be done by running the command below in the same terminal where you ran ARC.
 
-7. Once your ARC simulation ceases, we are now going to run Curve2Flood
+`bash
+arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
+`
+Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
+
+# Running Curve2Flood, The Second Time, and Again, And Again, And...
