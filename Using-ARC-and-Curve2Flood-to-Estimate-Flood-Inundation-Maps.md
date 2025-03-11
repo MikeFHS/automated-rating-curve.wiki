@@ -26,6 +26,8 @@ Now let's first run our ARC simulation by typing the command below into your pro
 arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 `
 
+In this simulation, you're using the "qout_median" and "qout_max_premium" streamflow in the "nwm30_reanalysis_streamflow.csv" file. These are the median and 1.5Xmaximum from the 1979-2023 simulation of the NWM version 3.0 retrospective simulation.  
+
 If ARC begins to run successfully, you should see a progress bar beginning to fill. The outputs of this are simulation will be in your Bathymetry and VDT folder. 
 
 In your Bathymetry folder, the outputs are your ARC_Bathy.tif file, which can be opened in the GIS of your choice and represent the two-dimensional profile for bathymetry that ARC was able to estimate for our modeling domain. A description of how ARC estimates bathymetry can be found [here](https://github.com/MikeFHS/automated-rating-curve/wiki/Estimating-Bathymetry-in-ARC). 
@@ -41,3 +43,6 @@ arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
 
 # Running Curve2Flood, The Second Time, and Again, And Again, And...
+Now, finally, we can create some flood inundation maps. To do this, let's open the "ARC_InputFiles\ARC_Input_File_Bathy.txt" file. Again, make sure the paths are pointing to the files on your machine. But we are going to make a few more changes.
+
+1. 
