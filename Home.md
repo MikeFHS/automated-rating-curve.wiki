@@ -9,4 +9,4 @@ Here is also a breakdown on [the two methodologies employed to estimate bathymet
 
 Here is a breakdown of [all the arguments found in the input file that tell ARC how to operate](https://github.com/MikeFHS/automated-rating-curve/wiki/ARC-Input-File-Arguments). 
 
-ARC can be used with the [Curve2Flood tool](https://github.com/MikeFHS/curve2flood) to create flood inundation maps and/or estimate topobathymetric profiles. 
+ARC can be used with the [Curve2Flood tool](https://github.com/MikeFHS/curve2flood) to create flood inundation maps and/or estimate topobathymetric profiles. Here is an example of how ARC and Curve2Flood can be used to simulate flood inundation maps.
