@@ -65,6 +65,6 @@ To do that, we are going to take some observed flood inundation maps that were c
 
 To do this, were going to use a simple but popular and effective metric for evaluating flood inundation maps called the Critical Success Index (CSI). CSI is:
 
-$CSI = $ 
+$CSI =  tp / (tp+fp+fn) $ 
 
 
