@@ -22,9 +22,9 @@ Here are the steps we will take to get our flood inundation maps.
 
 Now let's first run our ARC simulation by typing the command below into your prompt:
 
-`bash
+```bash
 arc "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
-`
+```
 
 In this simulation, you're using the "qout_median" and "qout_max_premium" streamflow in the "nwm30_reanalysis_streamflow.csv" file. These are the median and 1.5Xmaximum from the 1979-2023 simulation of the NWM version 3.0 retrospective simulation.  
 
@@ -37,9 +37,9 @@ In your VDT folder, the outputs are the VDT_Database.txt and ARC_Curvefile.csv, 
 # Running Curve2Flood, The First Time
 Once your ARC simulation ceases, we are now going to run Curve2Flood to "burn" or "smooth" the ARC bathymetry into the source digital elevation model (DEM). This can be done by running the command below in the same terminal where you ran ARC.
 
-`bash
+```bash
 curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
-`
+```
 Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
 
 # Running Curve2Flood, The Second Time
@@ -49,9 +49,9 @@ Now, finally, we can create some flood inundation maps. To do this, let's open t
 
 2. Now let's simulate the flood inundation with Curve2Flood by issuing the following command in your command prompt:
 
-`bash
+```bash
 curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt"
-`
+```
 
 # Compare Results to Observations
 Remember this famous quote, ["All models are wrong, but some are useful"](https://en.wikipedia.org/wiki/All_models_are_wrong)?
@@ -70,17 +70,17 @@ To calculate CSI, we will use a defined study area, the "Analysis_Boundaries\Neu
 
 In your downloaded folder, you have a Python script named "calculate_csi.py". In the command prompt where you are running ARC and Curve2Flood, type:
 
-`bash
+```bash
 cd path\to\where\your\downloaded\file\is
-`
+```
 
 Now open "calculate_csi.py" in a text editor of your choice. Scroll to the bottom of the script and update the paths for observed_flood_raster,     estimated_flood_raster, and study_area_boundary_shapefile.
 
 Then go back to your command prompt and issue this command:
 
-`bash
+```bash
 python calculate_csi.py
-`
+```
 
 When the processing ceases, the command prompt will issue a decimal value. This is your CSI for the flood map you created using ARC and Curve2Flood.
 
