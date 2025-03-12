@@ -52,7 +52,6 @@ Now, finally, we can create some flood inundation maps. To do this, let's open t
 `bash
 curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt"
 `
-3. Repeat Step 1, then Step 2, for the "oct9_8am.csv", "oct12_3pm.csv", and "oct13_1pm.csv" streamflows.
 
 # Compare Results to Observations
 Remember this famous quote, ["All models are wrong, but some are useful"](https://en.wikipedia.org/wiki/All_models_are_wrong)?
@@ -75,11 +74,15 @@ In your downloaded folder, you have a Python script named "calculate_csi.py". In
 cd path\to\where\your\downloaded\file\is
 `
 
-Now run in the command prompt:
+Now open "calculate_csi.py" in a text editor of your choice. Scroll to the bottom of the script and update the paths for observed_flood_raster,     estimated_flood_raster, and study_area_boundary_shapefile.
+
+Then go back to your command prompt and issue this command:
 
 `bash
 python calculate_csi.py
 `
+
+When the processing ceases, the command prompt will issue a decimal value. This is your CSI for the flood map you created using ARC and Curve2Flood.
 
 
 
