@@ -42,10 +42,10 @@ curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 `
 Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
 
-# Running Curve2Flood, The Second Time, and Again, And Again, And Again...
+# Running Curve2Flood, The Second Time
 Now, finally, we can create some flood inundation maps. To do this, let's open the "ARC_InputFiles\ARC_Input_File_Bathy.txt" file. Again, make sure the paths are pointing to the files on your machine. But we are going to make a few more changes.
 
-1. In "ARC_InputFiles\ARC_Input_File_Bathy.txt", lets point the "Comid_Flow_File" argument to the "flood_event_hydrographs\oct9_5am.csv" streamflow and name "OutFLD" the "oct9_5am.tif". 
+1. In "ARC_InputFiles\ARC_Input_File_Bathy.txt", lets point the "Comid_Flow_File" argument to the "flood_event_hydrographs\oct13_1pm.csv" streamflow and name "OutFLD" the "oct13_1pm.tif". The file "oct13_1pm.csv" contains NWM Version 3.0 streamflow for the October 13, 2016 at 13:00 UTC for our study area. 
 
 2. Now let's simulate the flood inundation with Curve2Flood by issuing the following command in your command prompt:
 
@@ -63,8 +63,24 @@ However, let's see how well our flood maps reflect reality.
 
 To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods.  
 
-To do this, were going to use a simple but popular and effective metric for evaluating flood inundation maps called the Critical Success Index (CSI). CSI is:
+To do this, were going to use a simple but popular and effective metric for evaluating estimated flood inundation maps called the Critical Success Index (CSI). CSI is:
 
-$CSI =  tp / (tp+fp+fn) $ 
+$CSI =  TP / (TP+FP+FN) $
+
+To calculate CSI, we will use a defined study area, the "Analysis_Boundaries\Neuse_shp.shp" you have in the folder you downloaded from the Google Drive. The study area will define which raster cells we are analyzing. In the CSI formula, TP or true positive, is the number of raster cells in our observed flood inundation raster and our estimated flood inundation raster that are both flooded. FP or false positive, is the number of raster cells where our observed flood inundation raster is not flooded but the estimated flood inundation raster is flooded. FN or false negative, is the number of raster cells where where observed flood inundation raster is flooded but the estimated flood inundation raster is not flooded.   
+
+In your downloaded folder, you have a Python script named "calculate_csi.py". In the command prompt where you are running ARC and Curve2Flood, type:
+
+`bash
+cd path\to\where\your\downloaded\file\is
+`
+
+Now run in the command prompt:
+
+`bash
+python calculate_csi.py
+`
+
+
 
 
