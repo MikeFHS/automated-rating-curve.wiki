@@ -4,7 +4,7 @@ Using streamflow from the [retrospective simulations of the National Water Model
 
 We can then take remotely sensed flood inundation maps and see how our simulations performed.
 
-Here are the steps we will take to get our flood inundation maps.
+Here are the steps we will take to get our flood inundation maps and compare them to observations.
 
 # Set Things Up
 
