@@ -56,11 +56,11 @@ curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt"
 # Compare Results to Observations
 Remember this famous quote, ["All models are wrong, but some are useful"](https://en.wikipedia.org/wiki/All_models_are_wrong)?
 
-Maybe not, but that quote summarizes how our computer models are never going to totally reflect reality. 
+If you're not a nerd, maybe not. But that quote summarizes how our computer models are never going to totally reflect reality. 
 
-However, let's see how well our flood maps reflect reality.
+However, let's try to see how well our flood maps reflect reality.
 
-To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods.  
+To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods. Remotely sensed flood inundation maps are rarely perfect themselves but this one will give us an idea of how well our model performed.
 
 To do this, were going to use a simple but popular and effective metric for evaluating estimated flood inundation maps called the Critical Success Index (CSI). CSI is:
 
