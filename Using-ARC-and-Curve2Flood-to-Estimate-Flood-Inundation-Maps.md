@@ -42,6 +42,8 @@ curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Bathy.txt"
 ```
 Once the simulation ceases, you will now see a new file in your bathymetry folder named "FS_Bathy.tif". This is the DEM with the ARC bathymetry added to it. We will now use this and Curve2Flood to map different days of flooding during 2016 floods. 
 
+For more details on this Curve2Flood bathymetry smoothing process check out [this page](https://github.com/MikeFHS/curve2flood/wiki/Creating-a-Topobathymetric-Surface-with-Curve2Flood).
+
 # Running Curve2Flood, The Second Time
 Now, finally, we can create some flood inundation maps. To do this, let's open the "ARC_InputFiles\ARC_Input_File_Bathy.txt" file. Again, make sure the paths are pointing to the files on your machine. But we are going to make a few more changes.
 
@@ -52,6 +54,7 @@ Now, finally, we can create some flood inundation maps. To do this, let's open t
 ```bash
 curve2flood "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt"
 ```
+For more details on this Curve2Flood flood inundation mapping process check out [this page](https://github.com/MikeFHS/curve2flood/wiki/Creating-a-Flood-Inundation-Map-with-Curve2Flood).
 
 # Compare Results to Observations
 Remember this famous quote, ["All models are wrong, but some are useful"](https://en.wikipedia.org/wiki/All_models_are_wrong)?
@@ -60,7 +63,7 @@ If you're not a nerd, maybe not. But that quote summarizes how our computer mode
 
 However, let's try to see how well our flood maps reflect reality.
 
-To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods. Remotely sensed flood inundation maps are rarely perfect themselves but this one will give us an idea of how well our model performed.
+To do that, we are going to take some observed flood inundation maps that were captured by satellites and refined by [The University of Alabama Surface Dynamics Modeling Lab](https://sdml.ua.edu/) to see how well our estimates of flood inundation compared to what the satellites captured for the 2016 floods. Remotely sensed flood inundation maps are not perfect themselves but this one will give us an idea of how well our model performed.
 
 To do this, were going to use a simple but popular and effective metric for evaluating estimated flood inundation maps called the Critical Success Index (CSI). CSI is:
 
