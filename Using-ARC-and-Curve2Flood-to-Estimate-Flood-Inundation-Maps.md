@@ -10,7 +10,7 @@ Here are the steps we will take to get our flood inundation maps and compare the
 
 1. In [this Google Drive](https://drive.google.com/drive/folders/1hPwoo1jKDoBKTCwTTN5J7eEDxfHJCnvX?usp=sharing), you can find the inputs necessary to run this simulation. Please download these.  
 
-2. Download and [install Miniconda for your local machine](https://www.anaconda.com/docs/getting-started/miniconda/install). Then open a terminal or command prompt where Miniconda is active and issue this command to create your conda environment:
+2. Download and [install Miniconda for your local machine](https://www.anaconda.com/download/). Then open a terminal or command prompt where Miniconda is active and issue this command to create your conda environment:
 
 ```bash
 conda create -c conda-forge -n nencarta_py310 python=3.10 numba=0.60 gdal pyarrow geopandas pandas netcdf4 cython dask fiona s3fs xarray zarr beautifulsoup4 dataretrieval geojson progress tqdm geoglows pygeos noise pillow=9.0.1 rasterio
