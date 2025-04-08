@@ -10,13 +10,25 @@ Here are the steps we will take to get our flood inundation maps and compare the
 
 1. In [this Google Drive](https://drive.google.com/drive/folders/1hPwoo1jKDoBKTCwTTN5J7eEDxfHJCnvX?usp=sharing), you can find the inputs necessary to run this simulation. Please download these.  
 
-2. Install ARC using the README instructions at the bottom of [this page](https://github.com/MikeFHS/automated-rating-curve).
+2. Download and [install Miniconda for your local machine](https://www.anaconda.com/docs/getting-started/miniconda/install). Then open a terminal or command prompt where Miniconda is active and issue this command to create your conda environment:
 
-3. Using the Conda environment you set up in Step 2, install Curve2Flood using the README instructions at the bottom of [this page](https://github.com/MikeFHS/curve2flood). 
+```bash
+conda create -c conda-forge -n nencarta_py310 python=3.10 numba=0.60 gdal pyarrow geopandas pandas netcdf4 cython dask fiona s3fs xarray zarr beautifulsoup4 dataretrieval geojson progress tqdm geoglows pygeos noise pillow=9.0.1 rasterio
+```
 
-4. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.
+3. Now let's activate your Miniconda environment with the command:
 
-5. Open or navigate to the command window you are using to run Miniconda, activate your Conda environment.
+```bash
+conda activate nencarta_py310
+```
+
+4. Using the Conda environment you set up in Step 2 and activated in Step 3, install ARC using the README instructions at the bottom of [this page](https://github.com/MikeFHS/automated-rating-curve).
+
+5. Using the Conda environment you set up in Step 2 and activated in Step 3, install Curve2Flood using the README instructions at the bottom of [this page](https://github.com/MikeFHS/curve2flood). 
+
+6. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.
+
+7. Open or navigate to the command window you are using to run Miniconda, activate your Conda environment.
 
 # Running ARC
 
