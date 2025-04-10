@@ -63,7 +63,7 @@ Now, finally, we can create some flood inundation maps!
 
 Open up the "path\to\your\ARC_InputFiles\ARC_Input_File_Forecast.txt" file that is in the Google Drive data you downloaded. Let's use [TextPad](https://www.textpad.com/home) to open it since tabs in this file are important. Replace the filepaths in this file with those are on your machine. NOTE: The space between an argument and the path must have a tab between it!
 
-1. In "ARC_InputFiles\ARC_Input_File_Bathy.txt", lets point the "Comid_Flow_File" argument to the "flood_event_hydrographs\oct13_1pm.csv" streamflow and name "OutFLD" the "oct13_1pm.tif". The file "oct13_1pm.csv" contains NWM Version 3.0 streamflow for the October 13, 2016 at 13:00 UTC for our study area. 
+1. In "ARC_InputFiles\ARC_Input_File_Forecast.txt", lets point the "Comid_Flow_File" argument to the "flood_event_hydrographs\oct13_1pm.csv" streamflow and name "OutFLD" the "oct13_1pm.tif". The file "oct13_1pm.csv" contains NWM Version 3.0 streamflow for the October 13, 2016 at 13:00 UTC for our study area. 
 
 2. Now let's simulate the flood inundation with Curve2Flood by issuing the following command in your command prompt:
 
