@@ -83,7 +83,7 @@ For more details on this Curve2Flood flood inundation mapping process check out 
 # Compare Results to Observations
 Remember this famous quote, ["All models are wrong, but some are useful"](https://en.wikipedia.org/wiki/All_models_are_wrong)?
 
-If you're not a nerd, maybe not. But that quote summarizes how our computer models are never going to totally reflect reality. 
+If you're a nerd, maybe. But that quote summarizes how our computer models are never going to totally reflect reality. 
 
 However, let's try to see how well our flood maps reflect reality.
 
