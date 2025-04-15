@@ -22,13 +22,17 @@ conda create -c conda-forge -n arc_n_curve2flood_py310 python=3.10 numba=0.60 pi
 conda activate nencarta_py310
 ```
 
-4. Using the Conda environment you set up in Step 2 and activated in Step 3 by [downloading ARC](https://github.com/MikeFHS/automated-rating-curve/archive/refs/heads/main.zip), navigating into the `automated-rating-curve-main` directory using your command prompt (i.e., `cd path\to\automated-rating-curve-main`), and run the command:
+4. Using the Conda environment you set up in Step 2 and activated in Step 3 by [downloading and extracting ARC](https://github.com/MikeFHS/automated-rating-curve/archive/refs/heads/main.zip), navigating into the `automated-rating-curve-main` directory using your command prompt (i.e., `cd path\to\automated-rating-curve-main`), and run the command:
 
 ```bash
 pip install .
 ```
 
-5. Using the Conda environment you set up in Step 2 and activated in Step 3, install Curve2Flood using the README instructions at the bottom of [this page](https://github.com/MikeFHS/curve2flood). 
+4. Using the Conda environment you set up in Step 2 and activated in Step 3 by [downloading and extracting Curve2Flood](https://github.com/MikeFHS/curve2flood/archive/refs/heads/main.zip), navigating into the `curve2flood-main` directory using your command prompt (i.e., `cd path\to\curve2flood-main`), and run the command:
+
+```bash
+pip install .
+```
 
 6. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.
 
