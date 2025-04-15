@@ -34,7 +34,7 @@ pip install .
 pip install .
 ```
 
-6. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.
+6. In the files you downloaded from Google Drive, a folder labeled "ARC_InputFiles" will contain two text files. These text files will be used by ARC and Curve2Flood to perform their simulations. Most of these inputs are the files you downloaded from Google Drive. Replace the paths in the text files with those on your local machine. **NOTE: Make sure a tab is maintained between a label like "DEM_File" and the path you add. You may need to download and install [TextPad](https://www.textpad.com/download) in order to make sure a proper tab remains.**
 
 7. Open or navigate to the command window you are using to run Miniconda, activate your Conda environment.
 
