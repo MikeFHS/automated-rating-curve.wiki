@@ -22,7 +22,11 @@ conda create -c conda-forge -n arc_n_curve2flood_py310 python=3.10 numba=0.60 pi
 conda activate nencarta_py310
 ```
 
-4. Using the Conda environment you set up in Step 2 and activated in Step 3, install ARC using the README instructions at the bottom of [this page](https://github.com/MikeFHS/automated-rating-curve).
+4. Using the Conda environment you set up in Step 2 and activated in Step 3 by [downloading ARC](https://github.com/MikeFHS/automated-rating-curve/archive/refs/heads/main.zip), navigating into the `automated-rating-curve-main` directory using your command prompt (i.e., `cd path\to\automated-rating-curve-main`), and run the command:
+
+```bash
+pip install .
+```
 
 5. Using the Conda environment you set up in Step 2 and activated in Step 3, install Curve2Flood using the README instructions at the bottom of [this page](https://github.com/MikeFHS/curve2flood). 
 
