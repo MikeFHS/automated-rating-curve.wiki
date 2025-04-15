@@ -13,7 +13,7 @@ Here are the steps we will take to get our flood inundation maps and compare the
 2. Download and [install Miniconda for your local machine](https://www.anaconda.com/download/). Then open a terminal or command prompt where Miniconda is active and issue this command to create your conda environment:
 
 ```bash
-conda create -c conda-forge -n arc_n_curve2flood_py310 python=3.10 numba=0.60 gdal geopandas pandas netcdf4 dask fiona s3fs xarray zarr geojson progress tqdm pygeos pillow=9.0.1 rasterio
+conda create -c conda-forge -n arc_n_curve2flood_py310 python=3.10 numba=0.60 pillow=9.0.1 gdal geopandas pandas netcdf4 dask fiona s3fs xarray zarr geojson progress tqdm pygeos rasterio
 ```
 
 3. Now let's activate your Miniconda environment with the command:
