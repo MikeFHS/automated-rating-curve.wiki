@@ -19,7 +19,7 @@ conda create -c conda-forge -n arc_n_curve2flood_py310 python=3.10 numba=0.60 pi
 3. Now let's activate your Miniconda environment with the command:
 
 ```bash
-conda activate nencarta_py310
+conda activate arc_n_curve2flood_py310
 ```
 
 4. Use the Conda environment you set up in Step 2 and activated in Step 3 by [downloading and extracting ARC](https://github.com/MikeFHS/automated-rating-curve/archive/refs/heads/main.zip), navigating into the `automated-rating-curve-main` directory using your command prompt (i.e., `cd path\to\automated-rating-curve-main`), and run the command:
