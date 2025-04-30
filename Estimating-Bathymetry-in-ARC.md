@@ -31,7 +31,7 @@ In order to remove potential outliers, if any of the above options generate a th
 
 All that being said, hopefully you're still with us and not drooling on your keyboard! In order to use either the WSE or bank elevations in ARC, we've added the argument **Bathy_Use_Banks** to the ARC code. To use the bank elevations, make sure that you specify **Bathy_Use_Banks** as **True** in your ARC input file. ARC will default to this value being False if it is not specified and will use the WSE methodology instead. In either case, you will need to specify either a baseflow or channel forming discharge when you estimate bathymetry. These two values are typically not the same.
 
-[example_step2.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/src/arc/example_step2.py) includes a True/False Boolean argument that you can use to manipulate which functionality your using to estimate bathymetry. 
+[example_step2.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/examples/example_step2.py) includes a True/False Boolean argument that you can use to manipulate which functionality your using to estimate bathymetry. 
 
 # **References**
 
