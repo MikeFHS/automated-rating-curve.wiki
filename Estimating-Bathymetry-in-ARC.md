@@ -28,6 +28,8 @@ Alternative to using land cover, you can attempt to find the banks of a stream b
 
 ![ChatGPT Image May 2, 2025, 01_22_11 PM](https://github.com/user-attachments/assets/fb10c5c9-d8d2-4c74-bfc6-ce96b27f9e08)
 
+In order to use this approach to finding the banks of the stream, the argument 'FindBanksBasedOnLandCover' in the ARC input file must be equal to False or left out of the ARC input file, as ARC defaults to using the flat water surface to find the banks of streams.
+
 ## **2. Width-to-Depth Ratio**
 If using the land cover (1.a.) or flat surface (1.b.) methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000), illustrates this process.
 
