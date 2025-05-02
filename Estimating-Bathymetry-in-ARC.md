@@ -14,6 +14,7 @@ ARC employs two methods for estimating bathymetry. ARC assumes that all bathymet
 
 In either bathymetry estimation instance, ARC has to find the banks of the stream to perform its bathymetry estimation. ARC seeks to find the banks of each stream cell’s cross section using a sequential, three tiered approach. The first tier of the the three tiered approach has two options. If the third approach fails, ARC cannot estimate a bathymetry. 
 
+## **1.a. Land Cover**
 1.a.  If the stream cell was within land cover dataset's designated water land use class, starting at the stream cell and working outward in the cross-section, ARC looks laterally in the cross-section and determines where the continuous water land use classification ends. The cell where the water land use ends is determined to be the location of the banks. The image below depicts the location of a stream (green line) flowing through a land cover designated as water. In this case, the location where the water ends will be used to define the banks of the stream.
 
 ![image](https://github.com/user-attachments/assets/b1e28ac8-f103-4837-8292-f897fc08d1d0)
