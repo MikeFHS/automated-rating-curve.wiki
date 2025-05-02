@@ -23,8 +23,8 @@ If the stream cell was within land cover dataset's designated water land use cla
 
 The arguments 'LC_Water_Value' that specifies the value that represents water in the land use raster and setting 'FindBanksBasedOnLandCover' equal to True are necessary in your ARC input file to use this approach to find the banks of the stream. 
 
-## **1.b. Flat Surface**
-Alternative to using land cover, you can attempt to find the banks of a stream by assuming that the water surface in the original DEM is flat. Making this assumption, ARC will start at the stream cell and iteratively work outward in the cross-section until it encounters an elevation value that is 0.1 m or greater above the stream cells elevation. 
+## **1.b. Flat Water Surface**
+Alternative to using land cover, you can attempt to find the banks of a stream by assuming that the water surface in the original DEM is flat. Making this assumption, ARC will start at the stream cell and iteratively work outward in the cross-section until it encounters an elevation value that is 0.1 m or greater above the stream cells elevation. The figure below illustrates how the bank location is found using the flat water surface approach. 
 
 ![ChatGPT Image May 2, 2025, 01_22_11 PM](https://github.com/user-attachments/assets/fb10c5c9-d8d2-4c74-bfc6-ce96b27f9e08)
 
