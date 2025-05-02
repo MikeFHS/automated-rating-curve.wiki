@@ -2,11 +2,13 @@ ARC employs two methods for estimating bathymetry. ARC assumes that all bathymet
 
 # **Bank or Water Surface Elevation**
 
-1. The first bathymetry estimation technique uses an estimate of water surface elevation (WSE) and a baseflow estimate. This method assumes that the WSE in the DEM for the stream cell is below the bankfull WSE and thus, uses a baseflow estimate when creating the bathymetry. For instance, we've used the 50th percentile of the GEOGLOWS ECWMF Streamflow Service's flow duration curve as an approximate baseflow in the past. The figure below of a cross-section of the channel from the DEM describes this scenario.
+## **Water Surface Elevations and Baseflow
+The first bathymetry estimation technique uses an estimate of water surface elevation (WSE) and a baseflow estimate. This method assumes that the WSE in the DEM for the stream cell is below the bankfull WSE and thus, uses a baseflow estimate when creating the bathymetry. For instance, we've used the 50th percentile of the GEOGLOWS ECWMF Streamflow Service's flow duration curve as an approximate baseflow in the past. The figure below of a cross-section of the channel from the DEM describes this scenario.
 
 ![image](https://github.com/user-attachments/assets/f5352c93-d9a5-4e87-b2d2-40ba64517eea)
 
-2. The second bathymetry estimation technique uses an estimate bank elevations and a channel forming discharge. This method assumes that the minimum bank elevation for the stream cell is the bankfull elevation and thus, the discharge ARC utilizes should be a representative channel forming discharge. For instance, we've used the 2-year annual recurrence interval discharge from the GEOGLOWS ECWMF Streamflow Service as an approximate channel forming discharge in the past. The figure below of a cross-section of the channel from the DEM describes this scenario. 
+## **Bank Elevations and a Channel Forming Discharge
+The second bathymetry estimation technique uses an estimate bank elevations and a channel forming discharge. This method assumes that the minimum bank elevation for the stream cell is the bankfull elevation and thus, the discharge ARC utilizes should be a representative channel forming discharge. For instance, we've used the 2-year annual recurrence interval discharge from the GEOGLOWS ECWMF Streamflow Service as an approximate channel forming discharge in the past. The figure below of a cross-section of the channel from the DEM describes this scenario. 
 
 ![image](https://github.com/user-attachments/assets/af7fa153-e0c1-4c4d-a0e3-b6910644cc0d)
 
@@ -15,7 +17,7 @@ ARC employs two methods for estimating bathymetry. ARC assumes that all bathymet
 In either bathymetry estimation instance, ARC has to find the banks of the stream to perform its bathymetry estimation. ARC seeks to find the banks of each stream cell’s cross section using a sequential, three tiered approach. The first tier of the the three tiered approach has two options. If the third approach fails, ARC cannot estimate a bathymetry. 
 
 ## **1.a. Land Cover**
-1.a.  If the stream cell was within land cover dataset's designated water land use class, starting at the stream cell and working outward in the cross-section, ARC looks laterally in the cross-section and determines where the continuous water land use classification ends. The cell where the water land use ends is determined to be the location of the banks. The image below depicts the location of a stream (green line) flowing through a land cover designated as water. In this case, the location where the water ends will be used to define the banks of the stream.
+If the stream cell was within land cover dataset's designated water land use class, starting at the stream cell and working outward in the cross-section, ARC looks laterally in the cross-section and determines where the continuous water land use classification ends. The cell where the water land use ends is determined to be the location of the banks. The image below depicts the location of a stream (green line) flowing through a land cover designated as water. In this case, the location where the water ends will be used to define the banks of the stream.
 
 ![image](https://github.com/user-attachments/assets/b1e28ac8-f103-4837-8292-f897fc08d1d0)
 
