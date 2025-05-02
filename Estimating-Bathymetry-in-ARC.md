@@ -19,20 +19,21 @@ In either bathymetry estimation instance, ARC has to find the banks of the strea
 
 ![image](https://github.com/user-attachments/assets/b1e28ac8-f103-4837-8292-f897fc08d1d0)
 
-1.b.
+## **1.b. Flat Surface**
 
-
-2.  Second, if using land cover methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000), illustrates this process.
+## **2. Width-to-Depth Ratio**
+If using land cover and flat surface methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000), illustrates this process.
 
 ![image](https://github.com/user-attachments/assets/857afd82-7aca-4e25-a85f-4a52740d52fb)
 
-3.  Third, if the width-to-depth ratio fails to determine the banks of the cross-section, ARC assesses change in elevation moving laterally from the stream cell outward in the cross-section on the left and right side of the cross-section. ARC smoothes the cross-section elevations using a Savitzky-Golay filter (Savitzky and Golay, 1964; SciPy, 2024) and then determines where in the cross-section the change in elevation decreases and uses this point in the cross-section as the stream banks.
+## **3. Changes in Elevation**
+If the width-to-depth ratio fails to determine the banks of the cross-section, ARC assesses change in elevation moving laterally from the stream cell outward in the cross-section on the left and right side of the cross-section. ARC smoothes the cross-section elevations using a Savitzky-Golay filter (Savitzky and Golay, 1964; SciPy, 2024) and then determines where in the cross-section the change in elevation decreases and uses this point in the cross-section as the stream banks.
 
 In order to remove potential outliers, if any of the above options generate a thalweg depth that was >= 25 m, the same order of operations to find the banks is applied. If ARC reaches a point where either a bathymetry could not be estimated or the bathymetry creates a thalweg depth >= 25 m, no bathymetry is estimated for the stream cell.  The resulting bathymetry is then burned into the cross-section, using the elevation of the stream cell or the minimum stream bank height and the depth of the estimated bathymetry. 
 
 # **Test the Functionality Yourself** 
 
-All that being said, hopefully you're still with us and not drooling on your keyboard! In order to use either the WSE or bank elevations in ARC, we've added the argument **Bathy_Use_Banks** to the ARC code. To use the bank elevations, make sure that you specify **Bathy_Use_Banks** as **True** in your ARC input file. ARC will default to this value being False if it is not specified and will use the WSE methodology instead. In either case, you will need to specify either a baseflow or channel forming discharge when you estimate bathymetry. These two values are typically not the same.
+All that being said, hopefully you're still with us and not drooling on your keyboard! In order to use either the WSE or bank elevations in ARC, we've added the argument **Bathy_Use_Banks** to the ARC code. To use the bank elevations, make sure that you specify **Bathy_Use_Banks** as **True** in your ARC input file. ARC will default to this value being False if it is not specified and will use the WSE methodology instead. In either case, you will need to specify either a baseflow or channel forming discharge when you estimate bathymetry. These two values are typically not the same. This method assumes that you are using the land-cover as your first step in determining the locations and elevations of the banks.
 
 [example_step2.py](https://github.com/MikeFHS/automated-rating-curve/blob/main/examples/example_step2.py) includes a True/False Boolean argument that you can use to manipulate which functionality your using to estimate bathymetry. 
 
