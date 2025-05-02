@@ -26,8 +26,10 @@ The arguments 'LC_Water_Value' that specifies the value that represents water in
 ## **1.b. Flat Surface**
 Alternative to using land cover, you can attempt to find the banks of a stream by assuming that the water surface in the original DEM is flat. Making this assumption, ARC will start at the stream cell and iteratively work outward in the cross-section until it encounters an elevation value that is 0.1 m or greater above the stream cells elevation. 
 
+![ChatGPT Image May 2, 2025, 01_22_11 PM](https://github.com/user-attachments/assets/fb10c5c9-d8d2-4c74-bfc6-ce96b27f9e08)
+
 ## **2. Width-to-Depth Ratio**
-If using land cover and flat surface methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000), illustrates this process.
+If using the land cover (1.a.) or flat surface (1.b.) methodology proves unsuccessful, ARC then utilizes the DEM-derived cross-section elevations to incrementally assess width-to-depth ratio. At a stream’s cross-section, this method assumes that as depth of water in the cross-section increases, the width-to-depth ratio will typically decrease until water spills out of the banks and into the floodplain (Knighton, 1984; Copeland et al., 2000). The point of inflection of the width-to-depth ratio can be considered the location of the banks and this is the secondary method ARC utilizes to find the banks of the stream cell cross-section. The figure below, taken from Copeland et al. (2000), illustrates this process.
 
 ![image](https://github.com/user-attachments/assets/857afd82-7aca-4e25-a85f-4a52740d52fb)
 
