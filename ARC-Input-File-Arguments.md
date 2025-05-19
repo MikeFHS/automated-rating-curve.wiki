@@ -13,7 +13,7 @@ Here is a table explaining what each of the different arguments do when you run 
 | `Spatial_Units`                | Optional                       | `str`      | `deg`         | Spatial units                                                       |
 | `X_Section_Dist`               | Optional                       | `float`    | `5000.0`      | Cross-section with for one side of the cross-section                                              |
 | `Print_VDT_Database`           | Optional                       | `str`      | —             | Path to the output velocity/depth/top-width database                |
-| `Print_AP_Database` _(new)_    | Optional                       | `str`      | —             | Path to the output area & wetted-perimeter database                |
+| `Print_AP_Database`    | Optional                       | `str`      | —             | Path to the output area & wetted-perimeter database                |
 | `Print_Curve_File`             | Optional                       | `str`      | —             | Path to the output curve file                                       |
 | `Meta_File`                    | Optional                       | `str`      | —             | Path to the output metadata file                                    |
 | `Degree_Manip`                 | Optional                       | `float`    | `1.1`         | Degree manipulation attribute used to sample cross-sections                                      |
@@ -24,7 +24,7 @@ Here is a table explaining what each of the different arguments do when you run 
 | `Bathy_Trap_H`                 | Optional                       | `float`    | `0.2`         | Bathymetry trapezoid height                                         |
 | `Bathy_Use_Banks`              | Optional                       | `bool`     | `False`       | Whether to use bank elevations for bathymetry depth                 |
 | `AROutBATHY`                   | Optional                       | `str`      | —             | Path to the output bathymetry file                                  |
-| `BATHY_Out_File` _(new fallback)_ | Optional                    | `str`      | —             | Fallback key for bathymetry output (if `AROutBATHY` is blank)       |
+| `BATHY_Out_File`  | Optional                    | `str`      | —             | Fallback key for bathymetry output (if `AROutBATHY` is blank)       |
 | `AROutDEPTH`                   | Optional                       | `str`      | —             | Path to the output depth grid file                                    |
 | `AROutFLOOD`                   | Optional                       | `str`      | —             | Path to the output binary flood file                                       |
 | `XS_Out_File`                  | Optional                       | `str`      | —             | Path to the output cross-section file                               |
