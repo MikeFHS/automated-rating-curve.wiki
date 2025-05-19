@@ -29,6 +29,6 @@ Here is a table explaining what each of the different arguments do when you run 
 | `AROutFLOOD`                   | Optional                       | `str`      | —             | Path to the output binary flood file                                       |
 | `XS_Out_File`                  | Optional                       | `str`      | —             | Path to the output cross-section file                               |
 | `LC_Water_Value`               | Optional                       | `int`      | `80`          | Land-cover water value in the `LU_Raster_SameRes` file                                              |
-| `VDT_Database_NumIterations`   | Optional                       | `int`      | `15`          | Number of increments for VDT database and curve file generation          |
+| `VDT_Database_NumIterations`   | Optional                       | `int`      | `15`          | Number of water surface elevation (WSE) increments used for VDT database and curve file generation          |
 | `FindBanksBasedOnLandCover`    | Optional                       | `bool`     | `False`       | Whether to find banks based on land-cover                           |
 | `Reach_Average_Curve_File`     | Optional                       | `bool`     | `False`       | Whether to generate a reach-average curve file                      |
